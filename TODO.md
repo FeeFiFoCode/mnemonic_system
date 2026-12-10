@@ -5,7 +5,8 @@ Tick items off (`[x]`) as they're done, and add new ones at the bottom of their 
 ## Next up
 - [ ] **Design the sound link:** decide how a card's (or card pair's) sound brings its root to mind. Options: pick root names that fit the consonant code, or give each root a conlang name built from its cards' sounds.
 - [ ] **Major system 1 (T / D / TH):** choose a PAO from candidates that hold only that sound. Actions to consider: eat, tie, tow, dye, thaw, add, aid, toy, wade, weed, die.
-- [ ] **Major system 2–9:** same rule, one number at a time.
+- [ ] **Major system 2–9:** same rule, one number at a time (2 action = knee so far).
+- [ ] **Major system 00–99:** fill `data/major/major_slots_v0.csv`. So far 19 action = teep, 77 action = kick (find something better than kick?).
 - [ ] **Build the potency score:** join the reference datasets on word (imageability or concreteness, arousal, frequency) and rank the major-system candidates.
 
 ## Card system
@@ -35,4 +36,6 @@ Tick items off (`[x]`) as they're done, and add new ones at the bottom of their 
 - [x] Confirmed-correct list (3,038 words plus headwords)
 - [x] Kitchen and materials roots: 67 roots with four causes and a unique PAO for each
 - [x] Major system started: 0 = "Oz saws ice", plus S/Z candidates
+- [x] Major slots table: 0–9 and 00–99 (110 slots)
+- [x] Cork added (67 roots)
 - [x] References folder: word-norm papers and datasets

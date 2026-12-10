@@ -16,3 +16,6 @@ number,sound,word,sound_heard,role,status,link_to_root,note
 0,S/Z,eyes,Z,candidate (object),candidate,,
 0,S/Z,ease,Z,candidate (action),candidate,,
 0,S/Z,Zoe,Z,candidate (person),candidate,,
+2,N,knee (to knee),N,action,chosen (draft),,K is silent
+19,T + P,teep,"T, P",action,chosen (draft),,"Muay Thai push kick; T-P is 19, not 18"
+77,K + K,kick,"K, K",action,chosen (draft),,picture a roundhouse kick; maybe find something better

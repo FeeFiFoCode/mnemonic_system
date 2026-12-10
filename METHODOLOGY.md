@@ -115,6 +115,12 @@ It is no longer the main source, and the extracted-word accuracy work (steps 2�
 - **Datasets** (`references/datasets/`) were fetched only from GitHub and npm mirrors, because the authors' own sites can't be reached from this workspace. The Glasgow file is a 4,682-word subset, not the full 5,553.
 - **Purpose:** a planned "potency" score for candidate words (imageability or concreteness, plus arousal, adjusted for frequency). Not built yet.
 
+## 2026-12-09 · Step 10: Major system slots
+
+- **File:** `data/major/major_slots_v0.csv` (also the "Major slots" tab), with one row for each number: **0–9 and 00–99 as separate sets** (110 slots), each with sounds, Person, Action, Object, status and note. 1 and 01 are different numbers.
+- **Filled so far (draft):** 0 = Oz / saws / ice; 2 action = knee; 19 action = teep (Muay Thai push kick; T-P is 19, not 18); 77 action = kick (picture a roundhouse kick, maybe replace).
+- Candidate words still go in `data/major/major_system_v0.csv`.
+
 ---
 
 ## Open items
