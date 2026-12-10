@@ -103,6 +103,12 @@ It is no longer the main source, and the extracted-word accuracy work (steps 2�
 - At hand-built pace, 2,756 roots is a long build; start with the 52 single cards.
 - Semantically close roots (for example the 23 under *kili*) risk interference.
 
+## 2026-12-09 · Step 8: Major system candidates (started)
+
+- **File:** `data/major/major_system_v0.csv` (also the "Major system" tab in the Sheet). The plan is 0–9 first, then 00–99, then 000–999.
+- **Owner's rule:** a word for a number must contain **only that number's consonant sounds**, with any vowels around them (and h, w, y ignored). So *sand* is 021, not 0, and *ice*, *sea* and *Oz* are 0.
+- **Draft PAO for 0:** Oz (person) saws (action) ice (object). Other S and Z candidates are listed, and where one also exists in the roots list it's linked (soy to soybean, sew to cloth, hose to water), so the two systems can share images.
+
 ---
 
 ## Open items
