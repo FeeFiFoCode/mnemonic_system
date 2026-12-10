@@ -77,6 +77,31 @@ Conventions:
 - **Boissière links:** 22 items are headwords themselves; 5 are words inside a group (pumpkin, cucumber and watermelon under COURGE, sesame under HUILE, cinnamon under ÉCORCE); potato is under POMME; the rest were hand-matched to the nearest headword.
 - **Toki Pona:** only the base words (kili, kasi, pan, soko, namako, kiwen, telo, ko, selo) are official; the compounds are drafts. 23 of the first 50 roots fall under *kili*, so as one field it's overloaded.
 
+## 2026-12-09 · Direction change: from extracted to grounded roots
+
+**What changed.** The project started from the plan to mine Boissière for about 2,700 roots and judge them at scale. It has moved to **hand-building roots from things the owner actually lives with** (kitchen, materials), checked against Boissière and not taken from it.
+
+**Why.**
+- Cost: judging the extraction with model workers was heading for millions of tokens, so it was stopped (step 4). Scripts are cheap; model judgement is not.
+- Quality: an extracted word is often correct but means little to the owner. A root has to carry real personal meaning and a distinct sensory signature (step 7).
+- Concreteness: picturable roots are preferred, and abstract ones become modifiers.
+
+**What Boissière is used for now:**
+1. a reference to link each root to an idea group (`boissiere_headword`);
+2. a pool of candidate words when a category needs more roots;
+3. a check on gaps (ideas the owner hasn't covered).
+It is no longer the main source, and the extracted-word accuracy work (steps 2–6) is paused, not continued.
+
+**Working rules now:**
+- Roots are added in categories the owner chooses, one category at a time.
+- Every root gets its four causes and a unique Person, Action and Object, all checked by a script.
+- Any bulk model work needs an explicit go-ahead with a cost estimate first.
+
+**Known functional concerns** (see the design review in the chat of 2026-12-09):
+- How a card pair's sound cues its root is not designed yet (the major-system link).
+- At hand-built pace, 2,756 roots is a long build; start with the 52 single cards.
+- Semantically close roots (for example the 23 under *kili*) risk interference.
+
 ---
 
 ## Open items
