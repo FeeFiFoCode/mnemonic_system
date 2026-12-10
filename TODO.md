@@ -33,6 +33,6 @@ Tick items off (`[x]`) as they're done, and add new ones at the bottom of their 
 - [x] Accuracy checks: high about 88% after the junk filter, medium about 51%, low about 32%
 - [x] Junk filter, accent fix, coverage table
 - [x] Confirmed-correct list (3,038 words plus headwords)
-- [x] Kitchen and materials roots: 66 roots with four causes and a unique PAO for each
+- [x] Kitchen and materials roots: 67 roots with four causes and a unique PAO for each
 - [x] Major system started: 0 = "Oz saws ice", plus S/Z candidates
 - [x] References folder: word-norm papers and datasets
