@@ -68,7 +68,7 @@ Conventions:
 
 - **Why:** the owner wants roots grounded in things they actually live with, not only in Boissière. Every item here was named by the owner.
 - **File:** `data/pao/kitchen_roots_v0.csv`, one row per item, with category and subcategory (a practical culinary and materials schema, not strict botany), French, a Toki Pona draft, the Boissière headword and how it was matched, a status, the four causes (material, formal, efficient, final) and Person / Action / Object.
-- **Status values:** `root` (63, with cloth, wax, cardboard, loofah/sponge and paper), `variant` (folds into a root), `preparation` (better as an action or scene), `collapsed` (generic tea becomes the action "steeping"), `excluded` (the owner's call, or not a plant).
+- **Status values:** `root` (64, with cloth, wax, cardboard, loofah/sponge, paper and water), `variant` (folds into a root), `preparation` (better as an action or scene), `collapsed` (generic tea becomes the action "steeping"), `excluded` (the owner's call, or not a plant).
 - **Rules adopted:**
   1. Categories follow how the owner pictures and uses things.
   2. An item gets its own root only if it has its own sensory signature. Beans and spices stay single group roots unless one carries real meaning.
