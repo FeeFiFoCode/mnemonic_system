@@ -1,0 +1,1574 @@
+Headword,English,Type,Field,high,medium,low,best_band,usable
+abandon,abandonment,Abstract,Feelings & character,0,0,6,low,6
+abattement,dejection,Abstract,Feelings & character,8,20,0,high,8
+abondance,abundance,Abstract,"Quantity, space & time",6,10,5,high,6
+abrégé,summary,Abstract,Language & the arts,0,0,19,low,19
+abri,shelter,Concrete (picturable),Places & buildings,16,0,0,high,16
+absence,absence,Abstract,"Quantity, space & time",7,12,0,high,7
+abstention,abstaining,Abstract,Society & law,0,0,0,none,0
+accord,agreement,Abstract,Society & law,0,15,13,medium,15
+accoucher,give birth,Action (verb),Health & medicine,0,0,0,none,0
+accusation,accusation,Abstract,Society & law,0,0,6,low,6
+acheter,buy,Action (verb),Money & trade,0,0,0,none,0
+acide,acid,Concrete (picturable),Materials & minerals,8,0,0,high,8
+acier,steel,Concrete (picturable),Materials & minerals,0,0,4,low,4
+action,action,Abstract,Motion & actions,0,31,39,medium,31
+adjudication,"auction, award",Abstract,Money & trade,0,9,0,medium,9
+affectation,affectation,Abstract,Feelings & character,0,0,4,low,4
+âge,age,Abstract,"Quantity, space & time",0,0,6,low,6
+agent,agent,Concrete (picturable),People & roles,0,9,9,medium,9
+aiguiser,sharpen,Action (verb),Tools & crafts,0,0,0,none,0
+ail,garlic,Concrete (picturable),Plants & farming,8,0,15,high,8
+aile,wing,Concrete (picturable),Animals,0,0,5,low,5
+aimer,love,Action (verb),Feelings & character,0,0,7,low,7
+air,air,Concrete (picturable),"Nature, sky & weather",0,12,29,medium,12
+aire,"threshing floor, area",Concrete (picturable),Places & buildings,0,0,0,none,0
+allure,"gait, pace",Abstract,Motion & actions,11,6,3,high,11
+alouette,lark,Concrete (picturable),Animals,0,0,9,low,9
+amande,almond,Concrete (picturable),Plants & farming,0,0,18,low,18
+amas,heap,Concrete (picturable),"Quantity, space & time",0,0,6,low,6
+amende,fine (penalty),Abstract,Society & law,0,0,0,none,0
+ami,friend,Concrete (picturable),People & roles,0,0,9,low,9
+amitié,friendship,Abstract,Feelings & character,0,0,6,low,6
+amour,love,Abstract,Feelings & character,8,0,11,high,8
+an,year,Abstract,"Quantity, space & time",0,0,0,none,0
+anatomie,anatomy,Abstract,Mind & knowledge,0,0,9,low,9
+ancre,anchor,Concrete (picturable),Travel & transport,0,0,14,low,14
+âne,donkey,Concrete (picturable),Animals,0,0,10,low,10
+angle,"angle, corner",Concrete (picturable),"Quantity, space & time",0,12,5,medium,12
+animal,animal,Concrete (picturable),Animals,0,10,0,medium,10
+anneau,ring,Concrete (picturable),Home & objects,0,24,0,medium,24
+annuler,cancel,Action (verb),Society & law,9,0,12,high,9
+antre,"cave, lair",Concrete (picturable),"Nature, sky & weather",0,0,9,low,9
+anus,anus,Concrete (picturable),Body,0,0,17,low,17
+apôtre,apostle,Concrete (picturable),Religion & the supernatural,4,9,0,high,4
+apparence,appearance,Abstract,Mind & knowledge,43,14,17,high,43
+appât,bait,Concrete (picturable),Tools & crafts,4,0,0,high,4
+appel,call,Abstract,Language & the arts,0,20,3,medium,20
+approuver,approve,Action (verb),Society & law,0,0,14,low,14
+après,after,Abstract,"Quantity, space & time",30,0,0,high,30
+arbitre,arbiter,Concrete (picturable),People & roles,11,6,5,high,11
+arbre,tree,Concrete (picturable),Plants & farming,61,11,32,high,61
+arc,"bow, arch",Concrete (picturable),War & weapons,2,11,9,high,2
+architecture,architecture,Abstract,Places & buildings,0,24,0,medium,24
+ardoise,slate,Concrete (picturable),Materials & minerals,16,10,7,high,16
+argent,"silver, money",Concrete (picturable),Money & trade,31,7,0,high,31
+argument,argument,Abstract,Language & the arts,43,6,0,high,43
+arme,weapon,Concrete (picturable),War & weapons,20,15,0,high,20
+armée,army,Concrete (picturable),War & weapons,19,0,5,high,19
+armoire,wardrobe,Concrete (picturable),Home & objects,10,10,11,high,10
+armure,armor,Concrete (picturable),War & weapons,25,0,4,high,25
+arracher,pull out,Action (verb),Motion & actions,19,0,10,high,19
+arranger,arrange,Action (verb),Motion & actions,46,0,3,high,46
+arrêt,"stop, ruling",Abstract,Motion & actions,30,8,0,high,30
+arrière,rear,Abstract,"Quantity, space & time",44,0,12,high,44
+arroser,water (plants),Action (verb),Plants & farming,0,8,0,medium,8
+art,art,Abstract,Language & the arts,26,6,19,high,26
+articulation,joint,Concrete (picturable),Body,12,6,19,high,12
+artillerie,artillery,Concrete (picturable),War & weapons,0,0,1,low,1
+association,association,Abstract,Society & law,0,0,17,low,17
+astre,"star, heavenly body",Concrete (picturable),"Nature, sky & weather",0,4,0,medium,4
+astrologie,astrology,Abstract,Mind & knowledge,0,0,5,low,5
+astronomie,astronomy,Abstract,Mind & knowledge,0,0,3,low,3
+attaque,attack,Abstract,War & weapons,0,15,0,medium,15
+attendre,wait,Action (verb),Motion & actions,0,0,9,low,9
+attention,attention,Abstract,Mind & knowledge,0,0,1,low,1
+attirer,attract,Action (verb),Motion & actions,7,4,17,high,7
+attribuer,attribute,Action (verb),Mind & knowledge,0,0,4,low,4
+auberge,inn,Concrete (picturable),Places & buildings,0,8,5,medium,8
+augmenter,increase,Action (verb),"Quantity, space & time",0,8,8,medium,8
+aumône,alms,Abstract,Religion & the supernatural,0,0,2,low,2
+autel,altar,Concrete (picturable),Religion & the supernatural,0,0,20,low,20
+autruche,ostrich,Concrete (picturable),Animals,0,0,6,low,6
+avant,"front, before",Abstract,"Quantity, space & time",0,0,38,low,38
+avare,miser,Concrete (picturable),People & roles,0,0,15,low,15
+avertir,warn,Action (verb),Language & the arts,0,6,0,medium,6
+avis,"opinion, notice",Abstract,Mind & knowledge,6,0,9,high,6
+avocat,lawyer,Concrete (picturable),People & roles,0,0,0,none,0
+avoine,oats,Concrete (picturable),Plants & farming,0,0,0,none,0
+axe,"axle, axis",Concrete (picturable),Tools & crafts,7,0,0,high,7
+bac,ferry,Concrete (picturable),Travel & transport,0,0,0,none,0
+bagage,baggage,Concrete (picturable),Travel & transport,7,0,8,high,7
+bain,bath,Concrete (picturable),Home & objects,0,5,0,medium,5
+balance,scales,Concrete (picturable),Tools & crafts,0,0,5,low,5
+balancer,swing,Action (verb),Motion & actions,0,17,10,medium,17
+banc,bench,Concrete (picturable),Home & objects,13,5,8,high,13
+bandage,bandage,Concrete (picturable),Health & medicine,0,0,10,low,10
+bande,"band, strip",Concrete (picturable),Home & objects,0,11,4,medium,11
+bandit,bandit,Concrete (picturable),People & roles,0,0,2,low,2
+bannir,banish,Action (verb),Society & law,0,1,0,medium,1
+banqueroute,bankruptcy,Abstract,Money & trade,0,0,0,none,0
+baptême,baptism,Concrete (picturable),Religion & the supernatural,6,7,0,high,6
+barbare,barbarian,Concrete (picturable),People & roles,0,0,12,low,12
+barbe,beard,Concrete (picturable),Body,14,4,15,high,14
+barre,bar,Concrete (picturable),Tools & crafts,20,0,0,high,20
+bas,"low, stocking",Quality (adjective),"Quantity, space & time",14,9,22,high,14
+bascule,seesaw,Concrete (picturable),Tools & crafts,4,0,5,high,4
+base,base,Concrete (picturable),"Quantity, space & time",0,48,6,medium,48
+bât,packsaddle,Concrete (picturable),Travel & transport,14,0,7,high,14
+bateau,boat,Concrete (picturable),Travel & transport,42,24,4,high,42
+bateleur,street performer,Concrete (picturable),People & roles,0,7,12,medium,7
+bâtir,build,Action (verb),Places & buildings,13,0,0,high,13
+bâton,stick,Concrete (picturable),Tools & crafts,28,34,0,high,28
+battre,beat,Action (verb),Motion & actions,45,16,0,high,45
+baume,balm,Concrete (picturable),Health & medicine,9,3,13,high,9
+beau,beautiful,Quality (adjective),Qualities,43,0,16,high,43
+beaucoup,"much, many",Abstract,"Quantity, space & time",0,22,10,medium,22
+bec,beak,Concrete (picturable),Animals,34,25,14,high,34
+bécasse,woodcock,Concrete (picturable),Animals,0,0,0,none,0
+bécassine,snipe,Concrete (picturable),Animals,7,0,0,high,7
+bénéfice,profit,Abstract,Money & trade,35,4,3,high,35
+bénir,bless,Action (verb),Religion & the supernatural,0,0,11,low,11
+berger,shepherd,Concrete (picturable),People & roles,0,8,0,medium,8
+besoin,need,Abstract,Feelings & character,10,0,11,high,10
+bestiaux,livestock,Concrete (picturable),Animals,7,9,9,high,7
+beurre,butter,Concrete (picturable),Food & drink,15,0,3,high,15
+bible,Bible,Concrete (picturable),Religion & the supernatural,0,9,5,medium,9
+bien,"good, property",Abstract,Qualities,45,0,20,high,45
+bienfait,kindness,Abstract,Feelings & character,4,0,5,high,4
+bière,"beer, coffin",Concrete (picturable),Food & drink,12,10,0,high,12
+bijou,jewel,Concrete (picturable),Clothing & textiles,0,0,0,none,0
+bile,bile,Concrete (picturable),Body,12,7,14,high,12
+billard,billiards,Concrete (picturable),Language & the arts,0,0,0,none,0
+billet,"ticket, note",Concrete (picturable),Money & trade,15,4,6,high,15
+biscuit,biscuit,Concrete (picturable),Food & drink,0,0,5,low,5
+bizarre,odd,Quality (adjective),Qualities,6,3,0,high,6
+blâme,blame,Abstract,Society & law,93,6,8,high,93
+blanc,white,Quality (adjective),Qualities,9,11,0,high,9
+blanchir,whiten,Action (verb),Qualities,0,0,6,low,6
+blason,coat of arms,Concrete (picturable),Society & law,4,2,0,high,4
+blasphème,blasphemy,Abstract,Religion & the supernatural,0,0,0,none,0
+blé,wheat,Concrete (picturable),Plants & farming,4,0,5,high,4
+blessure,wound,Concrete (picturable),Health & medicine,0,0,4,low,4
+bleu,blue,Quality (adjective),Qualities,0,0,10,low,10
+bobine,spool,Concrete (picturable),Tools & crafts,0,6,0,medium,6
+boire,drink,Action (verb),Food & drink,0,4,3,medium,4
+bois,wood,Concrete (picturable),Materials & minerals,39,21,20,high,39
+boisson,drink,Concrete (picturable),Food & drink,0,9,23,medium,9
+bol,bowl,Concrete (picturable),Home & objects,0,0,15,low,15
+bon,good,Quality (adjective),Qualities,9,0,17,high,9
+bonheur,happiness,Abstract,Feelings & character,0,0,0,none,0
+bord,edge,Concrete (picturable),"Quantity, space & time",0,11,7,medium,11
+botanique,botany,Abstract,Mind & knowledge,0,0,0,none,0
+botte,"boot, bundle",Concrete (picturable),Clothing & textiles,0,11,9,medium,11
+bouche,mouth,Concrete (picturable),Body,0,6,3,medium,6
+boucler,"buckle, lock",Action (verb),Clothing & textiles,0,0,7,low,7
+boue,mud,Concrete (picturable),"Nature, sky & weather",0,0,8,low,8
+bouffon,jester,Concrete (picturable),People & roles,0,0,14,low,14
+bouillie,porridge,Concrete (picturable),Food & drink,4,0,0,high,4
+bouillir,boil,Action (verb),Food & drink,0,0,10,low,10
+boule,ball,Concrete (picturable),Home & objects,0,0,4,low,4
+bourgeon,bud,Concrete (picturable),Plants & farming,0,0,8,low,8
+bourre,"stuffing, wad",Concrete (picturable),Materials & minerals,0,0,9,low,9
+bourse,"purse, exchange",Concrete (picturable),Money & trade,0,0,21,low,21
+boussole,compass,Concrete (picturable),Travel & transport,0,0,13,low,13
+bout,"end, tip",Concrete (picturable),"Quantity, space & time",16,0,9,high,16
+bouteille,bottle,Concrete (picturable),Home & objects,0,0,0,none,0
+bouton,"button, pimple",Concrete (picturable),Clothing & textiles,0,0,8,low,8
+branche,branch,Concrete (picturable),Plants & farming,0,0,0,none,0
+bras,arm,Concrete (picturable),Body,0,17,0,medium,17
+brave,brave,Quality (adjective),Feelings & character,0,8,22,medium,8
+briller,shine,Action (verb),"Nature, sky & weather",12,0,0,high,12
+brochet,pike (fish),Concrete (picturable),Animals,0,0,2,low,2
+broder,embroider,Action (verb),Clothing & textiles,0,0,14,low,14
+brosse,brush,Concrete (picturable),Home & objects,15,0,10,high,15
+brouillard,fog,Concrete (picturable),"Nature, sky & weather",0,0,32,low,32
+broyer,grind,Action (verb),Tools & crafts,11,8,0,high,11
+bru,daughter-in-law,Concrete (picturable),People & roles,0,0,4,low,4
+bruit,noise,Abstract,Language & the arts,56,16,3,high,56
+brûler,burn,Action (verb),"Nature, sky & weather",33,4,0,high,33
+brusque,abrupt,Quality (adjective),Feelings & character,20,25,0,high,20
+bureau,"desk, office",Concrete (picturable),Home & objects,14,0,9,high,14
+but,"goal, target",Abstract,Mind & knowledge,31,6,0,high,31
+cabestan,capstan,Concrete (picturable),Travel & transport,5,0,4,high,5
+cacher,hide,Action (verb),Motion & actions,45,0,17,high,45
+cadavre,corpse,Concrete (picturable),Body,6,0,4,high,6
+cadran,dial,Concrete (picturable),Tools & crafts,6,0,0,high,6
+café,coffee,Concrete (picturable),Food & drink,11,0,11,high,11
+cajoler,cajole,Action (verb),Feelings & character,0,0,6,low,6
+cal,callus,Concrete (picturable),Body,6,0,4,high,6
+calcul,"calculation, stone",Abstract,Mind & knowledge,0,0,6,low,6
+calendrier,calendar,Concrete (picturable),"Quantity, space & time",0,0,0,none,0
+calme,calm,Quality (adjective),Feelings & character,22,19,0,high,22
+camp,camp,Concrete (picturable),War & weapons,8,0,6,high,8
+campagne,"countryside, campaign",Concrete (picturable),"Nature, sky & weather",25,21,9,high,25
+canal,canal,Concrete (picturable),Places & buildings,34,10,0,high,34
+canard,duck,Concrete (picturable),Animals,21,4,0,high,21
+cap,cape (headland),Concrete (picturable),"Nature, sky & weather",0,0,8,low,8
+capable,capable,Quality (adjective),Qualities,0,0,0,none,0
+capacité,capacity,Abstract,"Quantity, space & time",12,0,17,high,12
+capitaux,capital (money),Abstract,Money & trade,0,4,0,medium,4
+caprice,whim,Abstract,Feelings & character,8,13,0,high,8
+carde,carding comb,Concrete (picturable),Tools & crafts,8,0,20,high,8
+cardinal,cardinal,Concrete (picturable),Religion & the supernatural,0,6,0,medium,6
+caresse,caress,Abstract,Feelings & character,5,0,0,high,5
+carnaval,carnival,Concrete (picturable),Language & the arts,0,9,5,medium,9
+carpe,carp,Concrete (picturable),Animals,9,0,0,high,9
+carré,square,Concrete (picturable),"Quantity, space & time",4,8,9,high,4
+carrière,"quarry, career",Concrete (picturable),Places & buildings,12,0,0,high,12
+carte,"card, map",Concrete (picturable),Home & objects,0,12,15,medium,12
+carton,cardboard,Concrete (picturable),Materials & minerals,18,6,4,high,18
+cas,case,Abstract,Mind & knowledge,0,6,15,medium,6
+cascade,waterfall,Concrete (picturable),"Nature, sky & weather",0,14,0,medium,14
+casque,helmet,Concrete (picturable),War & weapons,12,4,8,high,12
+casser,break,Action (verb),Motion & actions,8,26,0,high,8
+castor,beaver,Concrete (picturable),Animals,0,3,1,medium,3
+cause,cause,Abstract,Mind & knowledge,27,14,0,high,27
+causer,"chat, cause",Action (verb),Language & the arts,0,0,0,none,0
+caustique,caustic,Quality (adjective),Materials & minerals,0,0,0,none,0
+cavale,mare,Concrete (picturable),Animals,0,0,0,none,0
+cavalerie,cavalry,Concrete (picturable),War & weapons,30,2,10,high,30
+céder,yield,Action (verb),Motion & actions,22,0,15,high,22
+cèdre,cedar,Concrete (picturable),Plants & farming,4,0,8,high,4
+ceinture,belt,Concrete (picturable),Clothing & textiles,11,8,0,high,11
+cendre,ash,Concrete (picturable),"Nature, sky & weather",9,0,8,high,9
+cent,hundred,Abstract,"Quantity, space & time",10,6,0,high,10
+cercle,circle,Concrete (picturable),"Quantity, space & time",35,13,0,high,35
+cérémonie,ceremony,Abstract,Society & law,0,0,11,low,11
+cerf,stag,Concrete (picturable),Animals,31,19,0,high,31
+cerise,cherry,Concrete (picturable),Plants & farming,9,0,0,high,9
+certitude,certainty,Abstract,Mind & knowledge,26,15,10,high,26
+cerveau,brain,Concrete (picturable),Body,10,0,19,high,10
+cesser,stop,Action (verb),Motion & actions,12,16,0,high,12
+cétacé,whale (cetacean),Concrete (picturable),Animals,0,0,4,low,4
+chagrin,sorrow,Abstract,Feelings & character,16,9,0,high,16
+chaîne,chain,Concrete (picturable),Tools & crafts,0,17,0,medium,17
+chair,flesh,Concrete (picturable),Body,25,11,4,high,25
+chaleur,heat,Abstract,"Nature, sky & weather",35,14,1,high,35
+chambre,"room, chamber",Concrete (picturable),Places & buildings,26,28,0,high,26
+champignon,mushroom,Concrete (picturable),Plants & farming,0,16,0,medium,16
+chandelle,candle,Concrete (picturable),Home & objects,17,0,6,high,17
+changer,change,Action (verb),Motion & actions,86,12,8,high,86
+chanoine,canon (cleric),Concrete (picturable),Religion & the supernatural,28,4,0,high,28
+chant,song,Abstract,Language & the arts,67,27,0,high,67
+chanvre,hemp,Concrete (picturable),Plants & farming,18,0,5,high,18
+chapeau,hat,Concrete (picturable),Clothing & textiles,36,0,4,high,36
+char,chariot,Concrete (picturable),Travel & transport,0,6,11,medium,6
+charbon,coal,Concrete (picturable),Materials & minerals,18,4,0,high,18
+charcuterie,pork butchery,Concrete (picturable),Food & drink,0,0,0,none,0
+chardon,thistle,Concrete (picturable),Plants & farming,17,0,4,high,17
+charité,charity,Abstract,Feelings & character,0,6,11,medium,6
+charpente,timber frame,Concrete (picturable),Places & buildings,35,0,16,high,35
+charrue,plough,Concrete (picturable),Tools & crafts,18,5,6,high,18
+chasse,hunt,Abstract,Motion & actions,0,9,0,medium,9
+chasser,drive out,Action (verb),Motion & actions,17,0,0,high,17
+chaste,chaste,Quality (adjective),Feelings & character,9,8,0,high,9
+chat,cat,Concrete (picturable),Animals,4,6,0,high,4
+châtaigne,chestnut,Concrete (picturable),Plants & farming,0,0,0,none,0
+châtrer,castrate,Action (verb),Animals,0,0,0,none,0
+chaudron,cauldron,Concrete (picturable),Home & objects,0,0,0,none,0
+chaussure,footwear,Concrete (picturable),Clothing & textiles,27,0,6,high,27
+chauve,bald,Quality (adjective),Body,11,0,8,high,11
+chaux,lime (mineral),Concrete (picturable),Materials & minerals,14,18,11,high,14
+chef,"chief, leader",Concrete (picturable),People & roles,0,14,21,medium,14
+chemin,path,Concrete (picturable),Travel & transport,24,42,4,high,24
+cheminée,fireplace,Concrete (picturable),Home & objects,23,8,0,high,23
+chêne,oak,Concrete (picturable),Plants & farming,23,0,0,high,23
+chenille,caterpillar,Concrete (picturable),Animals,7,0,0,high,7
+cher,"dear, expensive",Quality (adjective),Money & trade,0,0,0,none,0
+chercher,search,Action (verb),Motion & actions,0,14,11,medium,14
+cheval,horse,Concrete (picturable),Animals,94,40,32,high,94
+cheveu,hair,Concrete (picturable),Body,0,0,10,low,10
+chèvre,goat,Concrete (picturable),Animals,11,0,9,high,11
+chevreuil,roe deer,Concrete (picturable),Animals,0,6,0,medium,6
+chicane,quibble,Abstract,Society & law,5,0,12,high,5
+chien,dog,Concrete (picturable),Animals,30,31,0,high,30
+chiffon,rag,Concrete (picturable),Clothing & textiles,0,0,5,low,5
+chimie,chemistry,Abstract,Mind & knowledge,19,0,4,high,19
+chirurgie,surgery,Abstract,Health & medicine,31,0,0,high,31
+choc,"shock, collision",Abstract,Motion & actions,22,0,0,high,22
+chocolat,chocolate,Concrete (picturable),Food & drink,0,6,0,medium,6
+choix,choice,Abstract,Mind & knowledge,14,7,4,high,14
+chou,cabbage,Concrete (picturable),Plants & farming,6,0,6,high,6
+christ,Christ,Concrete (picturable),Religion & the supernatural,0,11,5,medium,11
+chronologie,chronology,Abstract,"Quantity, space & time",0,6,0,medium,6
+ciel,sky,Concrete (picturable),"Nature, sky & weather",0,14,0,medium,14
+cierge,church candle,Concrete (picturable),Religion & the supernatural,0,0,15,low,15
+cigogne,stork,Concrete (picturable),Animals,0,0,0,none,0
+ciment,cement,Concrete (picturable),Materials & minerals,0,0,0,none,0
+circonstance,circumstance,Abstract,Mind & knowledge,0,10,0,medium,10
+cire,wax,Concrete (picturable),Materials & minerals,9,0,0,high,9
+cirque,circus,Concrete (picturable),Language & the arts,0,0,0,none,0
+ciseaux,scissors,Concrete (picturable),Tools & crafts,0,0,5,low,5
+citron,lemon,Concrete (picturable),Plants & farming,0,0,0,none,0
+classe,class,Abstract,Society & law,0,0,0,none,0
+clé,key,Concrete (picturable),Home & objects,0,0,17,low,17
+cloaque,"sewer, cesspit",Concrete (picturable),Places & buildings,0,0,9,low,9
+cloche,bell,Concrete (picturable),Religion & the supernatural,0,0,0,none,0
+clôture,fence,Concrete (picturable),Places & buildings,0,5,0,medium,5
+clou,nail,Concrete (picturable),Tools & crafts,0,0,5,low,5
+coffre,"chest, trunk",Concrete (picturable),Home & objects,0,0,0,none,0
+coi,"quiet, still",Quality (adjective),Feelings & character,40,0,0,high,40
+coiffure,hairstyle,Concrete (picturable),Clothing & textiles,0,0,9,low,9
+coin,"corner, wedge",Concrete (picturable),"Quantity, space & time",0,0,0,none,0
+col,"collar, mountain pass",Concrete (picturable),Clothing & textiles,0,0,11,low,11
+colère,anger,Abstract,Feelings & character,0,9,3,medium,9
+colle,glue,Concrete (picturable),Materials & minerals,0,0,11,low,11
+colonie,colony,Concrete (picturable),Society & law,0,0,9,low,9
+colonne,column,Concrete (picturable),Places & buildings,0,0,0,none,0
+combat,fight,Abstract,War & weapons,0,14,8,medium,14
+commencer,begin,Action (verb),"Quantity, space & time",0,0,7,low,7
+commerce,trade,Abstract,Money & trade,0,0,7,low,7
+commun,common,Quality (adjective),Qualities,0,6,5,medium,6
+compagnon,companion,Concrete (picturable),People & roles,0,0,7,low,7
+compenser,compensate,Action (verb),Money & trade,0,6,0,medium,6
+complet,complete,Quality (adjective),"Quantity, space & time",0,0,2,low,2
+complot,"plot, conspiracy",Abstract,Society & law,15,0,3,high,15
+compte,"account, count",Abstract,Money & trade,10,23,0,high,10
+concile,church council,Concrete (picturable),Religion & the supernatural,10,0,16,high,10
+concrétion,concretion,Concrete (picturable),Materials & minerals,0,0,0,none,0
+conduite,conduct,Abstract,Feelings & character,16,5,0,high,16
+confiance,trust,Abstract,Feelings & character,29,5,7,high,29
+confirmer,confirm,Action (verb),Mind & knowledge,13,8,0,high,13
+confiseur,confectioner,Concrete (picturable),People & roles,0,0,7,low,7
+connaître,know,Action (verb),Mind & knowledge,22,14,5,high,22
+conseil,"advice, council",Abstract,Society & law,0,15,22,medium,15
+conserver,preserve,Action (verb),Motion & actions,23,0,0,high,23
+consoler,console,Action (verb),Feelings & character,9,3,4,high,9
+constituer,constitute,Action (verb),Society & law,13,5,0,high,13
+conte,tale,Abstract,Language & the arts,0,12,6,medium,12
+contenir,contain,Action (verb),"Quantity, space & time",0,11,4,medium,11
+continuer,continue,Action (verb),"Quantity, space & time",0,22,18,medium,22
+contraction,contraction,Abstract,Body,6,0,13,high,6
+contrainte,constraint,Abstract,Society & law,12,11,5,high,12
+contrebande,smuggling,Abstract,Money & trade,0,8,10,medium,8
+convention,agreement,Abstract,Society & law,28,9,6,high,28
+convulsion,convulsion,Abstract,Health & medicine,0,10,7,medium,10
+copie,copy,Concrete (picturable),Language & the arts,15,0,10,high,15
+coq,rooster,Concrete (picturable),Animals,0,6,4,medium,6
+coquille,shell,Concrete (picturable),Animals,0,35,5,medium,35
+cor,horn (instrument),Concrete (picturable),Language & the arts,0,7,0,medium,7
+corbeau,"crow, raven",Concrete (picturable),Animals,15,0,0,high,15
+corde,rope,Concrete (picturable),Tools & crafts,64,34,30,high,64
+cordon,cord,Concrete (picturable),Tools & crafts,16,9,3,high,16
+corne,horn (animal),Concrete (picturable),Animals,21,4,5,high,21
+corps,body,Concrete (picturable),Body,39,16,12,high,39
+corriger,correct,Action (verb),Mind & knowledge,0,17,0,medium,17
+corsaire,privateer,Concrete (picturable),People & roles,0,0,0,none,0
+côté,side,Concrete (picturable),"Quantity, space & time",18,22,31,high,18
+côte,"rib, coast",Concrete (picturable),Body,0,0,8,low,8
+coton,cotton,Concrete (picturable),Plants & farming,18,0,5,high,18
+cou,neck,Concrete (picturable),Body,28,5,4,high,28
+couche,"layer, bed",Concrete (picturable),Home & objects,9,7,11,high,9
+coucher,lie down,Action (verb),Motion & actions,11,0,0,high,11
+coudre,sew,Action (verb),Clothing & textiles,4,15,17,high,4
+couler,"flow, sink",Action (verb),"Nature, sky & weather",62,4,4,high,62
+couleur,colour,Abstract,Qualities,68,14,6,high,68
+couper,cut,Action (verb),Tools & crafts,48,4,39,high,48
+cour,"court, courtyard",Concrete (picturable),Places & buildings,6,0,7,high,6
+courbe,curve,Concrete (picturable),"Quantity, space & time",52,24,0,high,52
+courge,gourd,Concrete (picturable),Plants & farming,20,0,18,high,20
+courir,run,Action (verb),Motion & actions,9,0,4,high,9
+couronne,crown,Concrete (picturable),Society & law,12,6,5,high,12
+courroie,strap,Concrete (picturable),Tools & crafts,14,0,14,high,14
+court,short,Quality (adjective),"Quantity, space & time",18,18,0,high,18
+couteau,knife,Concrete (picturable),Tools & crafts,42,17,0,high,42
+couverture,blanket,Concrete (picturable),Home & objects,0,10,15,medium,10
+couvrir,cover,Action (verb),Motion & actions,19,6,4,high,19
+craie,chalk,Concrete (picturable),Materials & minerals,0,8,0,medium,8
+crapaud,toad,Concrete (picturable),Animals,9,0,8,high,9
+crayon,pencil,Concrete (picturable),Language & the arts,11,4,0,high,11
+créance,"debt owed, credit",Abstract,Money & trade,0,0,0,none,0
+cresson,watercress,Concrete (picturable),Plants & farming,6,0,2,high,6
+creux,hollow,Concrete (picturable),"Quantity, space & time",46,18,0,high,46
+cri,"cry, shout",Abstract,Language & the arts,8,6,7,high,8
+crier,shout,Action (verb),Language & the arts,28,11,7,high,28
+crime,crime,Abstract,Society & law,38,0,0,high,38
+cristal,crystal,Concrete (picturable),Materials & minerals,12,16,5,high,12
+croc,"hook, fang",Concrete (picturable),Tools & crafts,16,0,12,high,16
+crocodile,crocodile,Concrete (picturable),Animals,0,0,5,low,5
+croire,believe,Action (verb),Religion & the supernatural,23,15,6,high,23
+croix,cross,Concrete (picturable),Religion & the supernatural,7,9,0,high,7
+croupe,rump,Concrete (picturable),Animals,0,10,0,medium,10
+cru,raw,Quality (adjective),Food & drink,0,15,4,medium,15
+cruel,cruel,Quality (adjective),Feelings & character,23,7,8,high,23
+crustacé,crustacean,Concrete (picturable),Animals,0,0,6,low,6
+cuir,leather,Concrete (picturable),Materials & minerals,34,0,4,high,34
+cuire,cook,Action (verb),Food & drink,24,0,5,high,24
+cuisine,"kitchen, cooking",Concrete (picturable),Food & drink,15,4,12,high,15
+cuivre,copper,Concrete (picturable),Materials & minerals,10,35,5,high,10
+cul,backside,Concrete (picturable),Body,0,0,7,low,7
+cuve,vat,Concrete (picturable),Home & objects,0,4,7,medium,4
+dame,lady,Concrete (picturable),People & roles,0,15,0,medium,15
+danger,danger,Abstract,Feelings & character,7,0,4,high,7
+danse,dance,Abstract,Language & the arts,0,0,11,low,11
+dard,"sting, dart",Concrete (picturable),War & weapons,0,13,9,medium,13
+date,date,Abstract,"Quantity, space & time",0,0,5,low,5
+débauche,debauchery,Abstract,Feelings & character,0,7,0,medium,7
+déchirer,tear,Action (verb),Motion & actions,0,0,12,low,12
+découper,"cut out, carve",Action (verb),Tools & crafts,0,0,4,low,4
+défendre,"defend, forbid",Action (verb),War & weapons,0,0,0,none,0
+dégager,"free, clear",Action (verb),Motion & actions,0,0,20,low,20
+dégoût,disgust,Abstract,Feelings & character,0,0,0,none,0
+degré,"degree, step",Abstract,"Quantity, space & time",41,6,0,high,41
+délai,delay,Abstract,"Quantity, space & time",0,11,0,medium,11
+délicat,delicate,Quality (adjective),Qualities,0,0,0,none,0
+demande,request,Abstract,Language & the arts,0,0,11,low,11
+dent,tooth,Concrete (picturable),Body,0,0,5,low,5
+dentelle,lace,Concrete (picturable),Clothing & textiles,0,0,13,low,13
+dépendance,dependence,Abstract,Society & law,0,0,6,low,6
+dépense,expense,Abstract,Money & trade,0,0,6,low,6
+déplaire,displease,Action (verb),Feelings & character,0,0,17,low,17
+derrière,behind,Abstract,"Quantity, space & time",0,27,0,medium,27
+description,description,Abstract,Language & the arts,0,0,0,none,0
+désir,desire,Abstract,Feelings & character,0,0,0,none,0
+désordre,disorder,Abstract,Qualities,0,0,4,low,4
+dessin,drawing,Concrete (picturable),Language & the arts,28,0,4,high,28
+destin,fate,Abstract,Religion & the supernatural,10,0,0,high,10
+destitué,dismissed,Quality (adjective),Society & law,0,0,0,none,0
+détonation,"explosion, bang",Abstract,War & weapons,0,0,0,none,0
+détour,detour,Abstract,Travel & transport,25,19,7,high,25
+détruire,destroy,Action (verb),Motion & actions,54,10,0,high,54
+dette,debt,Abstract,Money & trade,31,0,7,high,31
+deux,two,Abstract,"Quantity, space & time",69,17,13,high,69
+dévider,unwind (thread),Action (verb),Tools & crafts,0,0,0,none,0
+devin,soothsayer,Concrete (picturable),Religion & the supernatural,0,17,11,medium,17
+diable,devil,Concrete (picturable),Religion & the supernatural,20,8,0,high,20
+dialoguer,converse,Action (verb),Language & the arts,0,13,0,medium,13
+diamant,diamond,Concrete (picturable),Materials & minerals,39,15,19,high,39
+dieu,god,Concrete (picturable),Religion & the supernatural,61,64,17,high,61
+différent,different,Quality (adjective),Qualities,22,15,0,high,22
+difficile,difficult,Quality (adjective),Qualities,49,0,3,high,49
+difforme,deformed,Quality (adjective),Body,5,0,7,high,5
+diffus,"diffuse, wordy",Quality (adjective),Language & the arts,11,0,0,high,11
+digestion,digestion,Abstract,Body,5,22,3,high,5
+dimanche,Sunday,Abstract,"Quantity, space & time",0,4,0,medium,4
+dimension,dimension,Abstract,"Quantity, space & time",0,0,0,none,0
+diminuer,decrease,Action (verb),"Quantity, space & time",63,0,0,high,63
+diplomatie,diplomacy,Abstract,Society & law,0,9,0,medium,9
+dire,say,Action (verb),Language & the arts,50,14,18,high,50
+diriger,direct,Action (verb),Society & law,47,9,9,high,47
+discordant,discordant,Quality (adjective),Language & the arts,0,0,4,low,4
+discours,speech,Abstract,Language & the arts,13,12,4,high,13
+disparaître,disappear,Action (verb),Motion & actions,0,4,8,medium,4
+disposition,arrangement,Abstract,Mind & knowledge,0,0,10,low,10
+dispute,quarrel,Abstract,Language & the arts,18,14,13,high,18
+dissoudre,dissolve,Action (verb),Materials & minerals,5,0,8,high,5
+distance,distance,Abstract,"Quantity, space & time",0,10,0,medium,10
+distiller,distil,Action (verb),Mind & knowledge,0,4,4,medium,4
+distinct,distinct,Quality (adjective),Qualities,0,8,21,medium,8
+division,division,Abstract,"Quantity, space & time",11,28,0,high,11
+dix,ten,Abstract,"Quantity, space & time",15,5,3,high,15
+doigt,finger,Concrete (picturable),Body,19,16,9,high,19
+dôme,dome,Concrete (picturable),Places & buildings,0,0,7,low,7
+domestique,servant,Concrete (picturable),People & roles,2,0,17,high,2
+domestiquer,tame,Action (verb),Animals,0,0,0,none,0
+don,gift,Concrete (picturable),Feelings & character,34,14,6,high,34
+dos,back,Concrete (picturable),Body,38,23,0,high,38
+douane,customs,Concrete (picturable),Money & trade,0,0,6,low,6
+doute,doubt,Abstract,Mind & knowledge,0,0,4,low,4
+doux,"soft, sweet",Quality (adjective),Qualities,12,34,0,high,12
+douze,twelve,Abstract,"Quantity, space & time",7,0,9,high,7
+drap,"sheet, cloth",Concrete (picturable),Home & objects,46,4,3,high,46
+drapeau,flag,Concrete (picturable),Society & law,26,0,8,high,26
+droit,"right, law; straight",Abstract,Society & law,82,54,54,high,82
+dur,hard,Quality (adjective),Qualities,65,28,0,high,65
+eau,water,Concrete (picturable),"Nature, sky & weather",131,23,16,high,131
+écart,"gap, swerve",Abstract,"Quantity, space & time",25,8,3,high,25
+échecs,chess,Concrete (picturable),Language & the arts,0,0,8,low,8
+échelonner,"stagger, space out",Action (verb),"Quantity, space & time",0,10,0,medium,10
+échouer,"fail, run aground",Action (verb),Travel & transport,26,0,0,high,26
+éclipse,eclipse,Concrete (picturable),"Nature, sky & weather",0,0,0,none,0
+écliptique,ecliptic,Abstract,"Nature, sky & weather",0,0,0,none,0
+écluse,lock (canal),Concrete (picturable),Travel & transport,18,0,5,high,18
+école,school,Concrete (picturable),Places & buildings,0,28,0,medium,28
+écorce,bark,Concrete (picturable),Plants & farming,13,7,3,high,13
+écrire,write,Action (verb),Language & the arts,14,20,0,high,14
+écrit,writing,Concrete (picturable),Language & the arts,22,47,4,high,22
+écueil,reef,Concrete (picturable),"Nature, sky & weather",0,0,6,low,6
+écureuil,squirrel,Concrete (picturable),Animals,0,0,0,none,0
+effacer,erase,Action (verb),Language & the arts,17,0,16,high,17
+effet,effect,Abstract,Mind & knowledge,47,6,2,high,47
+égal,equal,Quality (adjective),"Quantity, space & time",15,4,4,high,15
+égarer,"mislay, lead astray",Action (verb),Motion & actions,0,0,6,low,6
+église,church,Concrete (picturable),Religion & the supernatural,25,48,0,high,25
+électricité,electricity,Abstract,Mind & knowledge,5,25,4,high,5
+élégance,elegance,Abstract,Qualities,0,9,11,medium,9
+éléphant,elephant,Concrete (picturable),Animals,0,6,4,medium,6
+éloquence,eloquence,Abstract,Language & the arts,0,0,8,low,8
+émail,enamel,Concrete (picturable),Materials & minerals,13,0,6,high,13
+emballer,pack,Action (verb),Money & trade,0,0,0,none,0
+embarras,"difficulty, fuss",Abstract,Feelings & character,47,14,0,high,47
+emboîter,fit together,Action (verb),Tools & crafts,0,0,11,low,11
+emphase,bombast,Abstract,Language & the arts,0,0,0,none,0
+emplâtre,poultice,Concrete (picturable),Health & medicine,0,0,14,low,14
+emploi,"use, job",Abstract,Society & law,29,6,13,high,29
+enclume,anvil,Concrete (picturable),Tools & crafts,0,12,4,medium,12
+enfant,child,Concrete (picturable),People & roles,57,42,4,high,57
+enfer,hell,Concrete (picturable),Religion & the supernatural,0,0,17,low,17
+engourdissement,numbness,Abstract,Body,0,0,17,low,17
+ennui,boredom,Abstract,Feelings & character,0,6,9,medium,6
+ennuyeux,boring,Quality (adjective),Feelings & character,29,0,10,high,29
+entaille,notch,Concrete (picturable),Tools & crafts,24,0,8,high,24
+entêté,stubborn,Quality (adjective),Feelings & character,24,0,1,high,24
+enthousiasme,enthusiasm,Abstract,Feelings & character,0,0,10,low,10
+entourer,surround,Action (verb),"Quantity, space & time",36,0,10,high,36
+entrelacer,interlace,Action (verb),Tools & crafts,0,0,8,low,8
+entreprendre,undertake,Action (verb),Motion & actions,18,0,6,high,18
+entrer,enter,Action (verb),Motion & actions,8,15,0,high,8
+entrevue,interview,Abstract,Language & the arts,0,13,0,medium,13
+enveloppe,envelope,Concrete (picturable),Home & objects,0,27,4,medium,27
+envelopper,wrap,Action (verb),Motion & actions,12,0,8,high,12
+envoi,dispatch,Abstract,Travel & transport,0,14,5,medium,14
+épais,thick,Quality (adjective),"Quantity, space & time",7,5,0,high,7
+épaule,shoulder,Concrete (picturable),Body,10,22,0,high,10
+épée,sword,Concrete (picturable),War & weapons,39,10,3,high,39
+épi,ear of grain,Concrete (picturable),Plants & farming,0,0,5,low,5
+épice,spice,Concrete (picturable),Food & drink,0,4,7,medium,4
+épidémie,epidemic,Abstract,Health & medicine,8,0,2,high,8
+épine,"thorn, spine",Concrete (picturable),Plants & farming,0,6,12,medium,6
+épingle,pin,Concrete (picturable),Clothing & textiles,0,12,11,medium,12
+équitation,horse riding,Abstract,Motion & actions,0,0,0,none,0
+ère,era,Abstract,"Quantity, space & time",0,0,46,low,46
+ermite,hermit,Concrete (picturable),Religion & the supernatural,11,0,15,high,11
+errant,wandering,Quality (adjective),Motion & actions,0,18,0,medium,18
+erreur,error,Abstract,Mind & knowledge,14,5,0,high,14
+escalier,staircase,Concrete (picturable),Places & buildings,22,0,0,high,22
+esclave,slave,Concrete (picturable),People & roles,28,0,0,high,28
+escrime,fencing,Abstract,War & weapons,0,0,3,low,3
+espèce,"species, kind",Abstract,Mind & knowledge,21,6,48,high,21
+espérer,hope,Action (verb),Feelings & character,0,0,37,low,37
+espion,spy,Concrete (picturable),People & roles,8,0,7,high,8
+esprit,"mind, spirit",Abstract,Mind & knowledge,6,32,0,high,6
+essai,"attempt, essay",Abstract,Mind & knowledge,7,24,0,high,7
+estime,esteem,Abstract,Feelings & character,5,0,16,high,5
+estomac,stomach,Concrete (picturable),Body,26,0,15,high,26
+étable,stable,Concrete (picturable),Places & buildings,5,16,7,high,5
+étain,tin,Concrete (picturable),Materials & minerals,12,0,0,high,12
+étang,pond,Concrete (picturable),"Nature, sky & weather",0,0,4,low,4
+état,state,Abstract,Society & law,62,31,74,high,62
+éteindre,extinguish,Action (verb),"Nature, sky & weather",8,0,18,high,8
+étendre,"spread, extend",Action (verb),"Quantity, space & time",30,15,13,high,30
+étendue,expanse,Abstract,"Quantity, space & time",0,33,0,medium,33
+étoffe,fabric,Concrete (picturable),Clothing & textiles,50,4,0,high,50
+étoile,star,Concrete (picturable),"Nature, sky & weather",0,17,0,medium,17
+étonnement,astonishment,Abstract,Feelings & character,0,13,6,medium,13
+étranger,foreigner,Concrete (picturable),People & roles,10,0,5,high,10
+étrennes,New Year's gifts,Concrete (picturable),Language & the arts,0,0,7,low,7
+étroit,narrow,Quality (adjective),"Quantity, space & time",6,8,2,high,6
+eucharistie,Eucharist,Concrete (picturable),Religion & the supernatural,0,0,0,none,0
+événement,event,Abstract,"Quantity, space & time",8,15,8,high,8
+éviter,avoid,Action (verb),Motion & actions,8,4,2,high,8
+exact,exact,Quality (adjective),Qualities,12,13,20,high,12
+exagéré,exaggerated,Quality (adjective),Language & the arts,0,0,5,low,5
+examen,exam,Abstract,Mind & knowledge,22,5,9,high,22
+exception,exception,Abstract,Mind & knowledge,0,0,4,low,4
+excès,excess,Abstract,"Quantity, space & time",0,26,0,medium,26
+exciter,excite,Action (verb),Feelings & character,41,0,5,high,41
+excommunier,excommunicate,Action (verb),Religion & the supernatural,0,0,8,low,8
+excrément,excrement,Concrete (picturable),Body,0,11,3,medium,11
+excuse,excuse,Abstract,Language & the arts,13,0,6,high,13
+exempt,exempt,Quality (adjective),Society & law,5,17,6,high,5
+exister,exist,Action (verb),Mind & knowledge,16,9,4,high,16
+expliquer,explain,Action (verb),Language & the arts,23,27,20,high,23
+extraordinaire,extraordinary,Quality (adjective),Qualities,0,0,0,none,0
+extrême,extreme,Quality (adjective),"Quantity, space & time",22,0,0,high,22
+fâché,angry,Quality (adjective),Feelings & character,56,0,7,high,56
+fâcheux,annoying,Quality (adjective),Feelings & character,0,0,15,low,15
+facile,easy,Quality (adjective),Qualities,21,15,0,high,21
+fadeur,blandness,Abstract,Food & drink,0,0,0,none,0
+fagot,bundle of sticks,Concrete (picturable),Materials & minerals,4,0,4,high,4
+faible,weak,Quality (adjective),Qualities,21,33,0,high,21
+faim,hunger,Abstract,Body,23,0,0,high,23
+faire,"do, make",Action (verb),Motion & actions,35,0,0,high,35
+faisan,pheasant,Concrete (picturable),Animals,4,0,0,high,4
+faisceau,"bundle, beam",Concrete (picturable),"Quantity, space & time",16,0,0,high,16
+familier,familiar,Quality (adjective),Feelings & character,0,20,7,medium,20
+famille,family,Concrete (picturable),People & roles,19,0,4,high,19
+fanatique,fanatic,Concrete (picturable),Religion & the supernatural,0,0,2,low,2
+fanfaron,braggart,Concrete (picturable),People & roles,0,0,15,low,15
+fantôme,ghost,Concrete (picturable),Religion & the supernatural,5,14,11,high,5
+farine,flour,Concrete (picturable),Food & drink,36,0,5,high,36
+fatigue,fatigue,Abstract,Body,41,13,0,high,41
+faucille,sickle,Concrete (picturable),Tools & crafts,0,0,10,low,10
+faucon,falcon,Concrete (picturable),Animals,0,6,0,medium,6
+faute,fault,Abstract,Society & law,15,0,9,high,15
+faux,false; scythe,Quality (adjective),Mind & knowledge,10,4,20,high,10
+faveur,favour,Abstract,Feelings & character,0,0,11,low,11
+femme,"woman, wife",Concrete (picturable),People & roles,0,40,21,medium,40
+fenêtre,window,Concrete (picturable),Places & buildings,0,0,16,low,16
+fente,"slit, crack",Concrete (picturable),"Quantity, space & time",0,0,6,low,6
+féodal,feudal,Quality (adjective),Society & law,0,0,0,none,0
+fer,iron,Concrete (picturable),Materials & minerals,18,50,23,high,18
+ferment,"ferment, yeast",Concrete (picturable),Food & drink,0,0,0,none,0
+fermer,close,Action (verb),Motion & actions,0,7,17,medium,7
+fermeté,firmness,Abstract,Feelings & character,0,7,6,medium,7
+fermier,farmer,Concrete (picturable),People & roles,8,0,3,high,8
+fertile,fertile,Quality (adjective),"Nature, sky & weather",0,4,0,medium,4
+fête,"feast, party",Abstract,Language & the arts,24,7,5,high,24
+feu,fire,Concrete (picturable),"Nature, sky & weather",9,7,6,high,9
+feuille,"leaf, sheet",Concrete (picturable),Plants & farming,0,22,12,medium,22
+fève,broad bean,Concrete (picturable),Plants & farming,0,0,0,none,0
+fibre,fibre,Concrete (picturable),Materials & minerals,0,0,20,low,20
+fièvre,fever,Abstract,Health & medicine,10,9,0,high,10
+fil,thread,Concrete (picturable),Clothing & textiles,0,15,9,medium,15
+filet,net,Concrete (picturable),Tools & crafts,0,21,4,medium,21
+fille,"girl, daughter",Concrete (picturable),People & roles,0,3,4,medium,3
+filtre,filter,Concrete (picturable),Tools & crafts,0,0,0,none,0
+fin,end; fine,Abstract,"Quantity, space & time",0,0,13,low,13
+finance,finance,Abstract,Money & trade,0,0,2,low,2
+finir,finish,Action (verb),"Quantity, space & time",0,0,10,low,10
+fixe,fixed,Quality (adjective),"Quantity, space & time",0,6,16,medium,6
+flatter,flatter,Action (verb),Language & the arts,0,0,0,none,0
+flèche,arrow,Concrete (picturable),War & weapons,0,0,12,low,12
+fleur,flower,Concrete (picturable),Plants & farming,11,15,6,high,11
+flûte,flute,Concrete (picturable),Language & the arts,22,12,0,high,22
+flux,"flow, tide",Abstract,"Nature, sky & weather",0,9,0,medium,9
+foc,jib (sail),Concrete (picturable),Travel & transport,4,0,3,high,4
+foi,faith,Abstract,Religion & the supernatural,0,14,0,medium,14
+foie,liver,Concrete (picturable),Body,15,0,15,high,15
+foison,plenty,Abstract,"Quantity, space & time",0,0,0,none,0
+folie,madness,Abstract,Feelings & character,10,12,12,high,10
+fonction,function,Abstract,Society & law,12,28,0,high,12
+fond,"bottom, background",Concrete (picturable),"Quantity, space & time",23,7,4,high,23
+fonderie,foundry,Concrete (picturable),Places & buildings,0,0,6,low,6
+fondeur,founder (metal),Concrete (picturable),People & roles,0,0,7,low,7
+fondre,melt,Action (verb),Materials & minerals,14,5,4,high,14
+fontaine,fountain,Concrete (picturable),Places & buildings,9,0,3,high,9
+force,strength,Abstract,Qualities,66,6,8,high,66
+forêt,forest,Concrete (picturable),"Nature, sky & weather",0,21,4,medium,21
+forge,forge,Concrete (picturable),Places & buildings,0,0,17,low,17
+forme,shape,Abstract,"Quantity, space & time",0,0,11,low,11
+fortification,fortification,Concrete (picturable),War & weapons,0,0,7,low,7
+fosse,"pit, grave",Concrete (picturable),"Nature, sky & weather",21,0,5,high,21
+fossile,fossil,Concrete (picturable),Materials & minerals,0,9,0,medium,9
+fou,madman; fool,Concrete (picturable),People & roles,3,6,5,high,3
+foudre,lightning,Concrete (picturable),"Nature, sky & weather",18,0,14,high,18
+fouet,whip,Concrete (picturable),Tools & crafts,16,0,0,high,16
+fouine,stone marten,Concrete (picturable),Animals,0,0,0,none,0
+four,oven,Concrete (picturable),Home & objects,39,21,0,high,39
+fourche,pitchfork,Concrete (picturable),Tools & crafts,14,4,6,high,14
+fourmi,ant,Concrete (picturable),Animals,6,37,0,high,6
+fourneau,"furnace, stove",Concrete (picturable),Home & objects,66,6,0,high,66
+fourrage,fodder,Concrete (picturable),Plants & farming,28,0,8,high,28
+fourreau,sheath,Concrete (picturable),War & weapons,0,0,4,low,4
+fourrure,fur,Concrete (picturable),Clothing & textiles,0,13,18,medium,13
+fragile,fragile,Quality (adjective),Qualities,0,0,10,low,10
+fragment,fragment,Concrete (picturable),"Quantity, space & time",0,21,11,medium,21
+fraise,strawberry,Concrete (picturable),Plants & farming,9,0,15,high,9
+franc,"frank, honest",Quality (adjective),Feelings & character,13,0,4,high,13
+frêne,ash tree,Concrete (picturable),Plants & farming,7,0,13,high,7
+friture,frying,Concrete (picturable),Food & drink,0,0,7,low,7
+froid,cold,Abstract,"Nature, sky & weather",14,8,0,high,14
+fromage,cheese,Concrete (picturable),Food & drink,0,0,14,low,14
+frotter,rub,Action (verb),Motion & actions,0,14,0,medium,14
+fruit,fruit,Concrete (picturable),Plants & farming,17,9,0,high,17
+fuite,"flight, leak",Abstract,Motion & actions,0,0,5,low,5
+fumée,smoke,Concrete (picturable),"Nature, sky & weather",0,6,5,medium,6
+fumier,manure,Concrete (picturable),"Nature, sky & weather",0,0,15,low,15
+funérailles,funeral,Concrete (picturable),Religion & the supernatural,0,9,15,medium,9
+fureur,fury,Abstract,Feelings & character,0,0,5,low,5
+fusil,rifle,Concrete (picturable),War & weapons,5,0,12,high,5
+futur,future,Abstract,"Quantity, space & time",0,0,0,none,0
+gai,cheerful,Quality (adjective),Feelings & character,11,6,9,high,11
+gain,gain,Abstract,Money & trade,9,7,12,high,9
+galant,gallant,Quality (adjective),Feelings & character,0,0,10,low,10
+galère,galley,Concrete (picturable),Travel & transport,0,27,0,medium,27
+galérien,galley slave,Concrete (picturable),People & roles,0,0,0,none,0
+garant,guarantor,Concrete (picturable),Society & law,0,0,18,low,18
+garde,guard,Concrete (picturable),War & weapons,0,8,5,medium,8
+garder,"keep, guard",Action (verb),Motion & actions,0,0,4,low,4
+garnir,"garnish, furnish",Action (verb),Home & objects,0,22,0,medium,22
+gâter,spoil,Action (verb),Qualities,0,10,12,medium,10
+gaule,long pole,Concrete (picturable),Tools & crafts,0,0,14,low,14
+gaz,gas,Concrete (picturable),Materials & minerals,0,16,0,medium,16
+géant,giant,Concrete (picturable),People & roles,0,0,8,low,8
+gelée,"frost, jelly",Concrete (picturable),"Nature, sky & weather",0,6,4,medium,6
+génération,generation,Abstract,People & roles,0,0,6,low,6
+généreux,generous,Quality (adjective),Feelings & character,0,0,8,low,8
+genièvre,juniper,Concrete (picturable),Plants & farming,0,0,0,none,0
+génital,genital,Quality (adjective),Body,0,0,5,low,5
+genou,knee,Concrete (picturable),Body,0,11,0,medium,11
+géographie,geography,Abstract,Mind & knowledge,0,0,12,low,12
+géologie,geology,Abstract,Mind & knowledge,0,0,8,low,8
+géométrie,geometry,Abstract,Mind & knowledge,0,0,11,low,11
+geste,gesture,Abstract,Language & the arts,0,0,4,low,4
+gibier,game (hunting),Concrete (picturable),Animals,9,23,0,high,9
+girouette,weathervane,Concrete (picturable),Places & buildings,0,5,0,medium,5
+glande,gland,Concrete (picturable),Body,11,0,11,high,11
+glisser,slide,Action (verb),Motion & actions,12,0,2,high,12
+gloire,glory,Abstract,Feelings & character,21,0,5,high,21
+glu,birdlime,Concrete (picturable),Materials & minerals,23,0,4,high,23
+gomme,"gum, eraser",Concrete (picturable),Materials & minerals,24,0,6,high,24
+gorge,throat,Concrete (picturable),Body,29,16,0,high,29
+goudron,tar,Concrete (picturable),Materials & minerals,12,0,4,high,12
+gouffre,chasm,Concrete (picturable),"Nature, sky & weather",14,0,0,high,14
+gourmand,glutton,Concrete (picturable),Food & drink,11,0,0,high,11
+goût,taste,Abstract,Food & drink,23,18,0,high,23
+goutte,drop; gout,Concrete (picturable),"Nature, sky & weather",13,7,5,high,13
+gouvernail,rudder,Concrete (picturable),Travel & transport,0,20,15,medium,20
+grâce,grace,Abstract,Qualities,20,8,0,high,20
+grain,grain,Concrete (picturable),Plants & farming,0,7,5,medium,7
+graine,seed,Concrete (picturable),Plants & farming,28,8,0,high,28
+graisse,"fat, grease",Concrete (picturable),Food & drink,25,9,9,high,25
+grammaire,grammar,Abstract,Language & the arts,0,0,0,none,0
+grand,"big, tall",Quality (adjective),"Quantity, space & time",4,30,4,high,4
+gratuit,free (of charge),Quality (adjective),Money & trade,0,0,0,none,0
+grave,"serious, grave",Quality (adjective),Feelings & character,38,0,3,high,38
+gravure,engraving,Concrete (picturable),Language & the arts,19,0,0,high,19
+greffe,graft,Concrete (picturable),Plants & farming,0,0,15,low,15
+grenade,"pomegranate, grenade",Concrete (picturable),Plants & farming,0,0,5,low,5
+grenier,"attic, granary",Concrete (picturable),Places & buildings,0,0,10,low,10
+gril,grill,Concrete (picturable),Home & objects,0,5,0,medium,5
+grille,"gate, grating",Concrete (picturable),Places & buildings,0,10,0,medium,10
+gros,"fat, big",Quality (adjective),"Quantity, space & time",12,20,20,high,12
+grossier,"coarse, rude",Quality (adjective),Qualities,11,0,0,high,11
+gruau,groats,Concrete (picturable),Food & drink,0,0,0,none,0
+guérir,heal,Action (verb),Health & medicine,0,0,11,low,11
+guerre,war,Abstract,War & weapons,12,11,8,high,12
+guet,"watch, lookout",Abstract,War & weapons,5,0,9,high,5
+gui,mistletoe,Concrete (picturable),Plants & farming,4,12,0,high,4
+guitare,guitar,Concrete (picturable),Language & the arts,4,0,5,high,4
+gymnase,gymnasium,Concrete (picturable),Places & buildings,6,0,5,high,6
+habile,skilful,Quality (adjective),Qualities,0,0,36,low,36
+habillement,clothing,Concrete (picturable),Clothing & textiles,0,0,5,low,5
+habit,"coat, habit",Concrete (picturable),Clothing & textiles,41,0,10,high,41
+habiter,dwell,Action (verb),Places & buildings,0,0,7,low,7
+habitude,habit,Abstract,Feelings & character,0,4,18,medium,4
+hache,axe,Concrete (picturable),Tools & crafts,16,0,0,high,16
+haillon,rag,Concrete (picturable),Clothing & textiles,0,0,7,low,7
+haine,hatred,Abstract,Feelings & character,27,4,5,high,27
+hameçon,fishhook,Concrete (picturable),Tools & crafts,0,0,8,low,8
+hanche,hip,Concrete (picturable),Body,4,5,8,high,4
+hardi,bold,Quality (adjective),Feelings & character,0,0,20,low,20
+hareng,herring,Concrete (picturable),Animals,9,0,15,high,9
+hargneux,surly,Quality (adjective),Feelings & character,0,0,0,none,0
+harnais,harness,Concrete (picturable),Travel & transport,0,0,4,low,4
+harpe,harp,Concrete (picturable),Language & the arts,7,0,0,high,7
+hasard,chance,Abstract,Mind & knowledge,15,22,13,high,15
+haut,high,Quality (adjective),"Quantity, space & time",25,26,20,high,25
+herbe,"grass, herb",Concrete (picturable),Plants & farming,25,0,0,high,25
+herculéen,Herculean,Quality (adjective),Qualities,0,0,0,none,0
+hériter,inherit,Action (verb),Society & law,18,41,3,high,18
+hernie,hernia,Concrete (picturable),Health & medicine,13,5,7,high,13
+hêtre,beech,Concrete (picturable),Plants & farming,0,0,0,none,0
+heure,hour,Abstract,"Quantity, space & time",5,0,4,high,5
+hibou,owl,Concrete (picturable),Animals,0,0,15,low,15
+hirondelle,swallow,Concrete (picturable),Animals,7,0,10,high,7
+histoire,"history, story",Abstract,Language & the arts,15,0,0,high,15
+homme,man,Concrete (picturable),People & roles,0,22,15,medium,22
+honneur,honour,Abstract,Feelings & character,0,14,0,medium,14
+honte,shame,Abstract,Feelings & character,16,19,5,high,16
+hôpital,hospital,Concrete (picturable),Health & medicine,0,10,3,medium,10
+horlogerie,clockmaking,Concrete (picturable),Tools & crafts,0,0,0,none,0
+horreur,horror,Abstract,Feelings & character,0,0,9,low,9
+houille,coal,Concrete (picturable),Materials & minerals,11,0,4,high,11
+houx,holly,Concrete (picturable),Plants & farming,4,0,0,high,4
+huile,oil,Concrete (picturable),Food & drink,37,4,0,high,37
+huissier,bailiff,Concrete (picturable),People & roles,14,0,0,high,14
+huit,eight,Abstract,"Quantity, space & time",10,0,9,high,10
+huître,oyster,Concrete (picturable),Animals,0,0,11,low,11
+humeur,mood,Abstract,Feelings & character,69,0,0,high,69
+humide,damp,Quality (adjective),"Nature, sky & weather",0,0,0,none,0
+hydraulique,hydraulics,Abstract,Mind & knowledge,0,0,0,none,0
+hypocrite,hypocrite,Concrete (picturable),People & roles,15,7,5,high,15
+hypothèque,mortgage,Abstract,Money & trade,0,0,4,low,4
+ignorance,ignorance,Abstract,Mind & knowledge,0,0,4,low,4
+image,image,Concrete (picturable),Language & the arts,5,12,12,high,5
+imagination,imagination,Abstract,Mind & knowledge,0,13,0,medium,13
+imiter,imitate,Action (verb),Language & the arts,22,14,6,high,22
+immobile,motionless,Quality (adjective),Motion & actions,0,17,12,medium,17
+imparfait,imperfect,Quality (adjective),Qualities,0,0,2,low,2
+impie,impious,Quality (adjective),Religion & the supernatural,0,0,4,low,4
+important,important,Quality (adjective),Qualities,26,0,0,high,26
+impossible,impossible,Quality (adjective),Mind & knowledge,0,0,8,low,8
+impôt,tax,Abstract,Money & trade,0,0,0,none,0
+imprimerie,printing,Concrete (picturable),Language & the arts,5,0,11,high,5
+imprimeur,printer,Concrete (picturable),People & roles,0,5,26,medium,5
+inattention,inattention,Abstract,Mind & knowledge,0,0,13,low,13
+incapable,incapable,Quality (adjective),Qualities,23,0,0,high,23
+inconnu,unknown,Quality (adjective),Mind & knowledge,0,5,12,medium,5
+inconvenant,improper,Quality (adjective),Society & law,0,21,7,medium,21
+inculte,uncultivated,Quality (adjective),"Nature, sky & weather",5,10,11,high,5
+indécis,undecided,Quality (adjective),Feelings & character,26,0,0,high,26
+indifférent,indifferent,Quality (adjective),Feelings & character,0,0,11,low,11
+indirect,indirect,Quality (adjective),"Quantity, space & time",0,0,4,low,4
+individu,individual,Concrete (picturable),People & roles,0,9,0,medium,9
+industrie,industry,Abstract,Money & trade,0,9,0,medium,9
+inégal,unequal,Quality (adjective),"Quantity, space & time",0,0,6,low,6
+inférieur,"lower, inferior",Quality (adjective),"Quantity, space & time",4,0,0,high,4
+infidèle,unfaithful,Quality (adjective),Feelings & character,0,0,4,low,4
+infirme,disabled,Quality (adjective),Health & medicine,0,0,0,none,0
+influence,influence,Abstract,Society & law,0,9,0,medium,9
+injure,insult,Abstract,Language & the arts,0,0,18,low,18
+injuste,unjust,Quality (adjective),Society & law,28,0,6,high,28
+innocent,innocent,Quality (adjective),Society & law,0,7,12,medium,7
+inondation,flood,Concrete (picturable),"Nature, sky & weather",0,0,0,none,0
+inquiet,anxious,Quality (adjective),Feelings & character,0,0,10,low,10
+inscription,inscription,Concrete (picturable),Language & the arts,7,0,29,high,7
+insecte,insect,Concrete (picturable),Animals,0,0,0,none,0
+insensible,insensitive,Quality (adjective),Feelings & character,0,14,20,medium,14
+instruction,instruction,Abstract,Mind & knowledge,0,7,5,medium,7
+instrument,instrument,Concrete (picturable),Tools & crafts,0,29,29,medium,29
+intelligence,intelligence,Abstract,Mind & knowledge,6,0,5,high,6
+intérêt,interest,Abstract,Money & trade,0,21,6,medium,21
+intérieur,interior,Concrete (picturable),"Quantity, space & time",16,0,5,high,16
+interruption,interruption,Abstract,"Quantity, space & time",0,0,14,low,14
+intervenir,intervene,Action (verb),Society & law,0,0,7,low,7
+intestins,intestines,Concrete (picturable),Body,28,13,10,high,28
+intrigue,intrigue,Abstract,Society & law,12,0,11,high,12
+irréflexion,thoughtlessness,Abstract,Mind & knowledge,0,0,0,none,0
+ivraie,darnel (weed),Concrete (picturable),Plants & farming,0,0,0,none,0
+ivresse,drunkenness,Abstract,Food & drink,13,0,10,high,13
+jais,jet (stone),Concrete (picturable),Materials & minerals,0,0,1,low,1
+jaloux,jealous,Quality (adjective),Feelings & character,4,0,0,high,4
+jambe,leg,Concrete (picturable),Body,16,0,13,high,16
+jardin,garden,Concrete (picturable),Plants & farming,34,0,6,high,34
+jaune,yellow,Quality (adjective),Qualities,14,5,0,high,14
+jet,"throw, jet",Abstract,Motion & actions,17,0,0,high,17
+jeter,throw,Action (verb),Motion & actions,18,4,0,high,18
+jeu,"game, play",Abstract,Language & the arts,79,25,11,high,79
+jeune,young,Quality (adjective),People & roles,0,39,0,medium,39
+jeûner,fast,Action (verb),Religion & the supernatural,0,0,0,none,0
+joie,joy,Abstract,Feelings & character,51,7,0,high,51
+joindre,join,Action (verb),Motion & actions,11,24,4,high,11
+jouet,toy,Concrete (picturable),Language & the arts,20,0,6,high,20
+jour,day,Abstract,"Quantity, space & time",51,0,11,high,51
+juge,judge,Concrete (picturable),Society & law,42,17,3,high,42
+juger,judge,Action (verb),Society & law,24,15,0,high,24
+juif,Jew,Concrete (picturable),Religion & the supernatural,10,0,0,high,10
+jumeau,twin,Concrete (picturable),People & roles,0,0,5,low,5
+jurer,swear,Action (verb),Language & the arts,18,0,3,high,18
+jus,juice,Concrete (picturable),Food & drink,7,0,7,high,7
+juste,"fair, exact",Quality (adjective),Society & law,16,0,17,high,16
+justice,justice,Abstract,Society & law,43,0,5,high,43
+labour,ploughing,Abstract,Plants & farming,0,5,0,medium,5
+lac,lake,Concrete (picturable),"Nature, sky & weather",0,0,14,low,14
+lacet,"lace, snare",Concrete (picturable),Clothing & textiles,7,0,0,high,7
+lâche,coward; loose,Quality (adjective),Feelings & character,10,25,0,high,10
+laid,ugly,Quality (adjective),Qualities,29,8,7,high,29
+laine,wool,Concrete (picturable),Clothing & textiles,33,21,8,high,33
+lait,milk,Concrete (picturable),Food & drink,41,5,0,high,41
+laitage,dairy,Concrete (picturable),Food & drink,0,0,0,none,0
+lampe,lamp,Concrete (picturable),Home & objects,6,8,10,high,6
+lance,spear,Concrete (picturable),War & weapons,14,0,4,high,14
+langage,language,Abstract,Language & the arts,0,9,11,medium,9
+langue,"tongue, language",Concrete (picturable),Body,54,27,0,high,54
+langueur,languor,Abstract,Feelings & character,0,0,2,low,2
+lapin,rabbit,Concrete (picturable),Animals,11,0,6,high,11
+large,wide,Quality (adjective),"Quantity, space & time",13,0,13,high,13
+larme,tear,Concrete (picturable),Body,0,0,12,low,12
+las,weary,Quality (adjective),Body,0,17,14,medium,17
+latrines,latrines,Concrete (picturable),Places & buildings,0,0,11,low,11
+laurier,laurel,Concrete (picturable),Plants & farming,12,0,0,high,12
+laver,wash,Action (verb),Home & objects,0,0,3,low,3
+léger,light,Quality (adjective),"Quantity, space & time",0,9,8,medium,9
+légume,vegetable,Concrete (picturable),Plants & farming,0,5,0,medium,5
+lent,slow,Quality (adjective),Motion & actions,0,13,5,medium,13
+léproserie,leper house,Concrete (picturable),Health & medicine,0,0,4,low,4
+lettre,letter,Concrete (picturable),Language & the arts,56,72,6,high,56
+levier,lever,Concrete (picturable),Tools & crafts,6,0,11,high,6
+lèvre,lip,Concrete (picturable),Body,0,0,27,low,27
+libre,free,Quality (adjective),Society & law,0,7,13,medium,7
+licence,licence,Abstract,Society & law,0,0,0,none,0
+lie,dregs,Concrete (picturable),Food & drink,10,0,13,high,10
+lier,tie,Action (verb),Tools & crafts,6,9,0,high,6
+lierre,ivy,Concrete (picturable),Plants & farming,6,0,7,high,6
+lieu,place,Abstract,"Quantity, space & time",45,15,30,high,45
+ligne,line,Concrete (picturable),"Quantity, space & time",5,65,0,high,5
+lime,file (tool),Concrete (picturable),Tools & crafts,22,0,7,high,22
+limite,limit,Abstract,"Quantity, space & time",4,20,4,high,4
+lin,"flax, linen",Concrete (picturable),Plants & farming,13,0,4,high,13
+linge,"linen, laundry",Concrete (picturable),Home & objects,13,4,0,high,13
+lingerie,lingerie,Concrete (picturable),Clothing & textiles,0,0,4,low,4
+lionne,lioness,Concrete (picturable),Animals,0,0,0,none,0
+liqueur,liqueur,Concrete (picturable),Food & drink,0,23,0,medium,23
+liquide,liquid,Concrete (picturable),Materials & minerals,17,9,0,high,17
+lire,read,Action (verb),Language & the arts,15,5,3,high,15
+lis,lily,Concrete (picturable),Plants & farming,0,0,13,low,13
+lit,bed,Concrete (picturable),Home & objects,45,9,11,high,45
+literie,bedding,Concrete (picturable),Home & objects,0,0,3,low,3
+littérature,literature,Abstract,Language & the arts,0,0,11,low,11
+liturgie,liturgy,Abstract,Religion & the supernatural,0,0,17,low,17
+livre,book,Concrete (picturable),Language & the arts,27,15,7,high,27
+loge,"lodge, box",Concrete (picturable),Places & buildings,16,5,0,high,16
+logement,lodging,Concrete (picturable),Places & buildings,29,0,0,high,29
+loi,law,Abstract,Society & law,10,9,13,high,10
+loin,far,Abstract,"Quantity, space & time",21,13,3,high,21
+long,long,Quality (adjective),"Quantity, space & time",22,0,0,high,22
+lot,"share, lot",Abstract,Money & trade,0,0,13,low,13
+loterie,lottery,Concrete (picturable),Money & trade,0,0,19,low,19
+louage,"hire, rental",Abstract,Money & trade,0,0,10,low,10
+louange,praise,Abstract,Language & the arts,0,0,12,low,12
+loup,wolf,Concrete (picturable),Animals,7,0,2,high,7
+lourd,heavy,Quality (adjective),"Quantity, space & time",28,1,1,high,28
+lucarne,skylight,Concrete (picturable),Places & buildings,0,0,0,none,0
+lucidité,lucidity,Abstract,Mind & knowledge,0,0,0,none,0
+lueur,glimmer,Concrete (picturable),"Nature, sky & weather",0,16,0,medium,16
+lumière,light,Concrete (picturable),"Nature, sky & weather",0,23,4,medium,23
+lune,moon,Concrete (picturable),"Nature, sky & weather",21,9,7,high,21
+luxe,luxury,Abstract,Money & trade,20,0,0,high,20
+luxure,lust,Abstract,Feelings & character,4,0,0,high,4
+machine,machine,Concrete (picturable),Tools & crafts,11,42,0,high,11
+maçon,mason,Concrete (picturable),People & roles,8,0,4,high,8
+magasin,"shop, store",Concrete (picturable),Money & trade,0,0,0,none,0
+magie,magic,Abstract,Religion & the supernatural,0,0,19,low,19
+magistrat,magistrate,Concrete (picturable),Society & law,8,0,8,high,8
+magnétisme,magnetism,Abstract,Mind & knowledge,0,4,0,medium,4
+maigre,thin,Quality (adjective),Body,25,0,6,high,25
+main,hand,Concrete (picturable),Body,9,31,7,high,9
+maison,house,Concrete (picturable),Places & buildings,18,36,6,high,18
+mal,"evil, pain",Abstract,Feelings & character,50,15,28,high,50
+maladie,illness,Abstract,Health & medicine,20,22,50,high,20
+maladresse,clumsiness,Abstract,Qualities,8,11,5,high,8
+mâle,male,Concrete (picturable),People & roles,0,0,6,low,6
+malheur,misfortune,Abstract,Feelings & character,21,7,0,high,21
+mamelle,"udder, breast",Concrete (picturable),Body,11,0,0,high,11
+manche,"sleeve, handle",Concrete (picturable),Clothing & textiles,14,0,0,high,14
+manger,eat,Action (verb),Food & drink,9,6,9,high,9
+manière,manner,Abstract,Feelings & character,0,4,9,medium,4
+manioc,cassava,Concrete (picturable),Plants & farming,0,0,12,low,12
+manque,lack,Abstract,"Quantity, space & time",0,17,11,medium,17
+marais,marsh,Concrete (picturable),"Nature, sky & weather",6,0,16,high,6
+marbre,marble,Concrete (picturable),Materials & minerals,0,0,22,low,22
+marchandise,goods,Concrete (picturable),Money & trade,0,0,0,none,0
+marché,market,Concrete (picturable),Money & trade,4,13,0,high,4
+marcher,walk,Action (verb),Motion & actions,0,0,4,low,4
+maréchal,"marshal, farrier",Concrete (picturable),People & roles,0,0,7,low,7
+marée,tide,Concrete (picturable),"Nature, sky & weather",9,0,0,high,9
+mariage,marriage,Concrete (picturable),People & roles,0,0,12,low,12
+marine,navy,Concrete (picturable),Travel & transport,0,0,0,none,0
+marque,"mark, brand",Concrete (picturable),Money & trade,0,11,18,medium,11
+marteau,hammer,Concrete (picturable),Tools & crafts,0,24,0,medium,24
+masque,mask,Concrete (picturable),Language & the arts,4,0,17,high,4
+mât,mast,Concrete (picturable),Travel & transport,24,5,0,high,24
+matelot,sailor,Concrete (picturable),People & roles,28,8,0,high,28
+mathématiques,mathematics,Abstract,Mind & knowledge,0,0,0,none,0
+matière,"matter, subject",Abstract,Materials & minerals,0,0,13,low,13
+mauve,mallow,Concrete (picturable),Plants & farming,0,0,28,low,28
+maxime,maxim,Abstract,Language & the arts,4,0,18,high,4
+mécanique,mechanics,Abstract,Mind & knowledge,0,12,4,medium,12
+méchant,wicked,Quality (adjective),Feelings & character,0,0,5,low,5
+médaille,medal,Concrete (picturable),Money & trade,0,0,13,low,13
+médecine,medicine,Abstract,Health & medicine,0,0,7,low,7
+médicament,medication,Concrete (picturable),Health & medicine,0,0,5,low,5
+médiocre,mediocre,Quality (adjective),Qualities,0,0,11,low,11
+mélange,mixture,Concrete (picturable),Materials & minerals,0,19,4,medium,19
+membrane,membrane,Concrete (picturable),Body,0,10,0,medium,10
+mémoire,memory,Abstract,Mind & knowledge,0,0,8,low,8
+mensonge,lie,Abstract,Language & the arts,0,0,0,none,0
+menuisier,joiner,Concrete (picturable),People & roles,0,7,5,medium,7
+mépris,contempt,Abstract,Feelings & character,0,10,0,medium,10
+mer,sea,Concrete (picturable),"Nature, sky & weather",26,15,46,high,26
+mercure,mercury,Concrete (picturable),Materials & minerals,0,0,11,low,11
+mère,mother,Concrete (picturable),People & roles,0,4,15,medium,4
+mérite,merit,Abstract,Qualities,0,7,5,medium,7
+messe,Mass,Concrete (picturable),Religion & the supernatural,5,10,4,high,5
+mesure,measure,Abstract,"Quantity, space & time",24,29,6,high,24
+métal,metal,Concrete (picturable),Materials & minerals,23,36,0,high,23
+météore,meteor,Concrete (picturable),"Nature, sky & weather",0,0,9,low,9
+métis,mixed-race person,Concrete (picturable),People & roles,0,0,5,low,5
+mets,dish (food),Concrete (picturable),Food & drink,25,23,0,high,25
+mettre,put,Action (verb),Motion & actions,0,13,25,medium,13
+meuble,furniture,Concrete (picturable),Home & objects,4,5,0,high,4
+meule,"millstone, haystack",Concrete (picturable),Tools & crafts,0,0,5,low,5
+midi,"noon, south",Abstract,"Quantity, space & time",0,0,0,none,0
+mie,breadcrumb (soft),Concrete (picturable),Food & drink,0,0,33,low,33
+miel,honey,Concrete (picturable),Food & drink,8,24,5,high,8
+milieu,middle,Abstract,"Quantity, space & time",0,0,0,none,0
+mille,thousand,Abstract,"Quantity, space & time",0,0,10,low,10
+millet,millet,Concrete (picturable),Plants & farming,0,0,1,low,1
+mince,thin,Quality (adjective),"Quantity, space & time",0,0,10,low,10
+mine,mine; look,Concrete (picturable),Places & buildings,0,9,17,medium,9
+minéral,mineral,Concrete (picturable),Materials & minerals,0,0,17,low,17
+ministre,minister,Concrete (picturable),Society & law,15,0,6,high,15
+minutie,meticulousness,Abstract,Qualities,0,0,0,none,0
+miroir,mirror,Concrete (picturable),Home & objects,0,12,0,medium,12
+mission,mission,Abstract,Religion & the supernatural,0,0,11,low,11
+mite,"moth, mite",Concrete (picturable),Animals,0,5,0,medium,5
+modèle,model,Concrete (picturable),Language & the arts,0,6,19,medium,6
+modération,moderation,Abstract,Feelings & character,0,13,0,medium,13
+moelle,marrow,Concrete (picturable),Body,0,0,0,none,0
+moine,monk,Concrete (picturable),Religion & the supernatural,0,22,5,medium,22
+moineau,sparrow,Concrete (picturable),Animals,0,0,3,low,3
+mois,month,Abstract,"Quantity, space & time",0,4,4,medium,4
+moisson,harvest,Concrete (picturable),Plants & farming,0,0,5,low,5
+moitié,half,Abstract,"Quantity, space & time",8,9,1,high,8
+mollusque,mollusc,Concrete (picturable),Animals,0,0,19,low,19
+monde,world,Concrete (picturable),"Nature, sky & weather",0,4,13,medium,4
+monnaie,"coins, currency",Concrete (picturable),Money & trade,24,23,0,high,24
+monstre,monster,Concrete (picturable),Religion & the supernatural,0,0,0,none,0
+montagne,mountain,Concrete (picturable),"Nature, sky & weather",0,23,4,medium,23
+montrer,show,Action (verb),Language & the arts,0,18,0,medium,18
+moquer,mock,Action (verb),Language & the arts,0,8,8,medium,8
+mort,death,Abstract,Body,8,19,7,high,8
+mortaise,mortise,Concrete (picturable),Tools & crafts,0,28,7,medium,28
+morue,cod,Concrete (picturable),Animals,7,6,2,high,7
+mot,word,Abstract,Language & the arts,78,0,11,high,78
+mou,soft,Quality (adjective),Qualities,11,0,13,high,11
+mouche,fly,Concrete (picturable),Animals,0,7,10,medium,7
+moulin,mill,Concrete (picturable),Places & buildings,26,4,0,high,26
+moulure,moulding,Concrete (picturable),Places & buildings,13,9,8,high,13
+mouton,sheep,Concrete (picturable),Animals,11,0,5,high,11
+mouvement,movement,Abstract,Motion & actions,0,27,0,medium,27
+moyen,means; middle,Abstract,Mind & knowledge,0,0,4,low,4
+multiple,multiple,Quality (adjective),"Quantity, space & time",0,0,0,none,0
+multitude,crowd,Concrete (picturable),People & roles,0,0,0,none,0
+municipal,municipal,Quality (adjective),Society & law,0,0,13,low,13
+mur,wall,Concrete (picturable),Places & buildings,0,0,12,low,12
+muscle,muscle,Concrete (picturable),Body,0,0,0,none,0
+muse,muse,Concrete (picturable),Language & the arts,0,11,14,medium,11
+musée,museum,Concrete (picturable),Places & buildings,0,0,8,low,8
+musique,music,Abstract,Language & the arts,0,0,0,none,0
+mystère,mystery,Abstract,Religion & the supernatural,0,0,0,none,0
+nager,swim,Action (verb),Motion & actions,0,3,13,medium,3
+naïf,naive,Quality (adjective),Feelings & character,0,0,4,low,4
+naître,be born,Action (verb),People & roles,0,0,0,none,0
+nature,nature,Abstract,"Nature, sky & weather",0,14,8,medium,14
+naufrage,shipwreck,Concrete (picturable),Travel & transport,0,0,2,low,2
+navette,shuttle,Concrete (picturable),Tools & crafts,0,10,0,medium,10
+navire,ship,Concrete (picturable),Travel & transport,55,5,14,high,55
+nécessaire,necessary,Quality (adjective),Qualities,0,0,9,low,9
+négation,negation,Abstract,Language & the arts,5,0,9,high,5
+nerf,nerve,Concrete (picturable),Body,12,0,9,high,12
+net,"clean, clear",Quality (adjective),Qualities,0,6,6,medium,6
+neuf,nine; new,Quality (adjective),"Quantity, space & time",9,0,6,high,9
+nez,nose,Concrete (picturable),Body,11,11,5,high,11
+nid,nest,Concrete (picturable),Animals,0,0,20,low,20
+niveau,level,Concrete (picturable),Tools & crafts,0,5,9,medium,5
+noble,noble,Concrete (picturable),Society & law,15,5,6,high,15
+noir,black,Quality (adjective),Qualities,9,0,8,high,9
+noix,walnut,Concrete (picturable),Plants & farming,4,9,7,high,4
+nom,name,Abstract,Language & the arts,0,7,13,medium,7
+nombre,number,Abstract,"Quantity, space & time",21,39,0,high,21
+note,note,Concrete (picturable),Language & the arts,0,8,0,medium,8
+nourrice,wet nurse,Concrete (picturable),People & roles,0,0,0,none,0
+nouveau,new,Quality (adjective),"Quantity, space & time",0,0,8,low,8
+nouvelle,news,Abstract,Language & the arts,0,0,0,none,0
+novice,novice,Concrete (picturable),People & roles,0,0,5,low,5
+nuire,harm,Action (verb),Feelings & character,0,0,3,low,3
+nuit,night,Abstract,"Quantity, space & time",0,0,0,none,0
+nul,null,Quality (adjective),"Quantity, space & time",16,0,19,high,16
+nymphe,nymph,Concrete (picturable),Religion & the supernatural,0,0,8,low,8
+obéir,obey,Action (verb),Society & law,0,3,5,medium,3
+objection,objection,Abstract,Language & the arts,0,0,7,low,7
+obligation,obligation,Abstract,Society & law,0,4,0,medium,4
+oblique,slanting,Quality (adjective),"Quantity, space & time",0,0,4,low,4
+obscur,dark,Quality (adjective),"Nature, sky & weather",0,0,6,low,6
+obstacle,obstacle,Concrete (picturable),Motion & actions,0,0,13,low,13
+occupation,occupation,Abstract,Society & law,0,0,8,low,8
+odeur,smell,Abstract,Body,1,9,0,high,1
+officier,officer,Concrete (picturable),War & weapons,0,0,0,none,0
+offrir,offer,Action (verb),Feelings & character,0,0,11,low,11
+oie,goose,Concrete (picturable),Animals,7,0,12,high,7
+oignon,onion,Concrete (picturable),Plants & farming,0,0,0,none,0
+oindre,anoint,Action (verb),Religion & the supernatural,0,4,8,medium,4
+oiseau,bird,Concrete (picturable),Animals,80,7,26,high,80
+oisif,idle,Quality (adjective),Feelings & character,0,0,0,none,0
+ongle,nail (finger),Concrete (picturable),Body,0,0,10,low,10
+opinion,opinion,Abstract,Mind & knowledge,5,7,0,high,5
+opposé,opposite,Quality (adjective),"Quantity, space & time",0,0,0,none,0
+optique,optics,Abstract,Mind & knowledge,0,0,6,low,6
+or,gold,Concrete (picturable),Materials & minerals,0,0,0,none,0
+ordre,order,Abstract,Society & law,0,17,12,medium,17
+ordure,filth,Concrete (picturable),"Nature, sky & weather",0,5,7,medium,5
+oreille,ear,Concrete (picturable),Body,5,14,14,high,5
+orfèvre,goldsmith,Concrete (picturable),People & roles,0,0,11,low,11
+orge,barley,Concrete (picturable),Plants & farming,6,0,4,high,6
+orgue,organ (instrument),Concrete (picturable),Language & the arts,23,0,0,high,23
+orgueil,pride,Abstract,Feelings & character,0,0,8,low,8
+orient,east,Abstract,"Quantity, space & time",0,0,26,low,26
+orner,adorn,Action (verb),Language & the arts,0,0,11,low,11
+ôter,remove,Action (verb),Motion & actions,11,25,0,high,11
+oubli,forgetting,Abstract,Mind & knowledge,0,0,26,low,26
+ouvert,open,Quality (adjective),"Quantity, space & time",0,4,17,medium,4
+ouvrier,worker,Concrete (picturable),People & roles,0,0,11,low,11
+ouvrir,open,Action (verb),Motion & actions,0,4,0,medium,4
+oxyde,oxide,Concrete (picturable),Materials & minerals,5,7,0,high,5
+page,page,Concrete (picturable),Language & the arts,22,0,0,high,22
+paille,straw,Concrete (picturable),Plants & farming,0,27,0,medium,27
+pain,bread,Concrete (picturable),Food & drink,6,25,8,high,6
+pair,"even, peer",Quality (adjective),"Quantity, space & time",0,0,9,low,9
+paître,graze,Action (verb),Animals,0,5,0,medium,5
+paix,peace,Abstract,Society & law,0,0,4,low,4
+palais,"palace, palate",Concrete (picturable),Places & buildings,0,0,4,low,4
+palmier,palm tree,Concrete (picturable),Plants & farming,6,0,13,high,6
+pamphlet,pamphlet,Concrete (picturable),Language & the arts,0,5,0,medium,5
+panier,basket,Concrete (picturable),Home & objects,0,4,23,medium,4
+pape,pope,Concrete (picturable),Religion & the supernatural,0,0,4,low,4
+papier,paper,Concrete (picturable),Language & the arts,13,21,0,high,13
+papillon,butterfly,Concrete (picturable),Animals,0,0,0,none,0
+parasite,parasite,Concrete (picturable),Animals,0,0,8,low,8
+pardon,forgiveness,Abstract,Feelings & character,0,0,3,low,3
+parent,"parent, relative",Concrete (picturable),People & roles,0,6,13,medium,6
+paresse,laziness,Abstract,Feelings & character,0,0,5,low,5
+parfait,perfect,Quality (adjective),Qualities,0,0,0,none,0
+parlement,parliament,Concrete (picturable),Society & law,0,0,4,low,4
+parler,speak,Action (verb),Language & the arts,0,0,6,low,6
+paroles,words,Abstract,Language & the arts,0,12,7,medium,12
+partage,sharing,Abstract,Money & trade,0,21,14,medium,21
+participer,take part,Action (verb),Society & law,0,0,7,low,7
+partie,part,Abstract,"Quantity, space & time",0,45,45,medium,45
+partir,leave,Action (verb),Motion & actions,0,6,10,medium,6
+pas,step,Abstract,Motion & actions,4,24,49,high,4
+passé,past,Abstract,"Quantity, space & time",0,22,0,medium,22
+passer,pass,Action (verb),Motion & actions,0,0,20,low,20
+passion,passion,Abstract,Feelings & character,0,0,13,low,13
+patience,patience,Abstract,Feelings & character,0,0,30,low,30
+pâtisserie,pastry,Concrete (picturable),Food & drink,0,0,0,none,0
+paume,palm (hand),Concrete (picturable),Body,0,6,10,medium,6
+pauvre,poor,Quality (adjective),Money & trade,0,0,9,low,9
+pavé,paving stone,Concrete (picturable),Places & buildings,10,6,10,high,10
+pavillon,"pavilion, flag",Concrete (picturable),Places & buildings,0,0,6,low,6
+pavot,poppy,Concrete (picturable),Plants & farming,0,4,0,medium,4
+payer,pay,Action (verb),Money & trade,0,19,4,medium,19
+pays,country,Concrete (picturable),Society & law,1,34,7,high,1
+peau,skin,Concrete (picturable),Body,18,11,4,high,18
+péché,sin,Abstract,Religion & the supernatural,0,0,18,low,18
+pêche,fishing; peach,Abstract,Motion & actions,0,12,0,medium,12
+peigne,comb,Concrete (picturable),Home & objects,0,10,9,medium,10
+peine,"pain, penalty",Abstract,Feelings & character,0,15,8,medium,15
+peinture,painting,Concrete (picturable),Language & the arts,0,9,0,medium,9
+peler,peel,Action (verb),Food & drink,0,6,18,medium,6
+pelle,shovel,Concrete (picturable),Tools & crafts,7,8,4,high,7
+penchant,inclination,Abstract,Feelings & character,0,0,11,low,11
+pendre,hang,Action (verb),Motion & actions,0,0,5,low,5
+pénétrer,penetrate,Action (verb),Motion & actions,0,0,16,low,16
+pensée,thought,Abstract,Mind & knowledge,0,4,12,medium,4
+percer,pierce,Action (verb),Tools & crafts,0,6,6,medium,6
+perdre,lose,Action (verb),Motion & actions,0,14,4,medium,14
+perdrix,partridge,Concrete (picturable),Animals,0,0,5,low,5
+permettre,allow,Action (verb),Society & law,12,0,0,high,12
+perroquet,parrot,Concrete (picturable),Animals,0,0,0,none,0
+petit,small,Quality (adjective),"Quantity, space & time",0,0,19,low,19
+peuple,"people, nation",Concrete (picturable),Society & law,11,5,4,high,11
+peur,fear,Abstract,Feelings & character,0,0,0,none,0
+pharmacie,pharmacy,Concrete (picturable),Health & medicine,0,0,0,none,0
+philosophie,philosophy,Abstract,Mind & knowledge,0,0,4,low,4
+phoque,seal,Concrete (picturable),Animals,0,0,0,none,0
+piano,piano,Concrete (picturable),Language & the arts,0,0,13,low,13
+pic,peak; pickaxe; woodpecker,Concrete (picturable),"Nature, sky & weather",0,0,23,low,23
+pie,magpie,Concrete (picturable),Animals,4,0,12,high,4
+pied,foot,Concrete (picturable),Body,0,7,41,medium,7
+piège,trap,Concrete (picturable),Tools & crafts,0,5,10,medium,5
+pierre,stone,Concrete (picturable),Materials & minerals,25,11,21,high,25
+pieu,stake,Concrete (picturable),Tools & crafts,0,0,17,low,17
+pigeon,pigeon,Concrete (picturable),Animals,0,5,14,medium,5
+pillage,looting,Abstract,War & weapons,0,0,5,low,5
+pin,pine,Concrete (picturable),Plants & farming,7,0,12,high,7
+pipe,pipe,Concrete (picturable),Home & objects,0,0,6,low,6
+piquer,"prick, sting",Action (verb),Motion & actions,0,7,4,medium,7
+pitié,pity,Abstract,Feelings & character,0,0,15,low,15
+plaie,wound,Concrete (picturable),Health & medicine,0,0,14,low,14
+plainte,complaint,Abstract,Language & the arts,0,0,0,none,0
+plaire,please,Action (verb),Feelings & character,0,0,16,low,16
+plaisir,pleasure,Abstract,Feelings & character,0,0,4,low,4
+plan,"plan, plane",Abstract,Mind & knowledge,0,0,0,none,0
+plancher,floor,Concrete (picturable),Places & buildings,0,0,11,low,11
+plante,plant,Concrete (picturable),Plants & farming,10,20,21,high,10
+planter,plant,Action (verb),Plants & farming,9,0,4,high,9
+plat,dish; flat,Concrete (picturable),Home & objects,0,14,15,medium,14
+plein,full,Quality (adjective),"Quantity, space & time",0,0,44,low,44
+pli,fold,Concrete (picturable),"Quantity, space & time",5,12,15,high,5
+plomb,lead,Concrete (picturable),Materials & minerals,15,4,4,high,15
+plombier,plumber,Concrete (picturable),People & roles,0,0,5,low,5
+plonger,dive,Action (verb),Motion & actions,0,0,4,low,4
+pluie,rain,Concrete (picturable),"Nature, sky & weather",5,4,5,high,5
+plume,"feather, pen",Concrete (picturable),Animals,0,0,11,low,11
+poésie,poetry,Abstract,Language & the arts,0,15,12,medium,15
+poids,weight,Abstract,"Quantity, space & time",19,5,0,high,19
+poignard,dagger,Concrete (picturable),War & weapons,0,0,4,low,4
+poil,"hair, fur",Concrete (picturable),Body,0,8,14,medium,8
+poinçon,"awl, punch",Concrete (picturable),Tools & crafts,0,0,0,none,0
+pointe,"point, tip",Concrete (picturable),"Quantity, space & time",0,25,0,medium,25
+poire,pear,Concrete (picturable),Plants & farming,0,3,10,medium,3
+pois,pea,Concrete (picturable),Plants & farming,16,0,0,high,16
+poison,poison,Concrete (picturable),Health & medicine,0,11,14,medium,11
+poisson,fish,Concrete (picturable),Animals,10,4,0,high,10
+poitrine,chest,Concrete (picturable),Body,9,6,12,high,9
+police,police,Concrete (picturable),Society & law,12,0,0,high,12
+polir,polish,Action (verb),Tools & crafts,0,5,4,medium,5
+politesse,politeness,Abstract,Society & law,0,0,22,low,22
+politique,politics,Abstract,Society & law,0,0,12,low,12
+polype,polyp,Concrete (picturable),Animals,0,0,1,low,1
+pomme,apple,Concrete (picturable),Plants & farming,12,4,0,high,12
+pompe,pump; pomp,Concrete (picturable),Tools & crafts,0,0,14,low,14
+ponctuation,punctuation,Abstract,Language & the arts,0,0,0,none,0
+porc,pig,Concrete (picturable),Animals,0,8,10,medium,8
+porcelaine,porcelain,Concrete (picturable),Materials & minerals,0,0,5,low,5
+port,port,Concrete (picturable),Travel & transport,0,0,4,low,4
+portatif,portable,Quality (adjective),Travel & transport,0,11,6,medium,11
+porte,door,Concrete (picturable),Places & buildings,0,13,9,medium,13
+porter,carry,Action (verb),Motion & actions,0,8,14,medium,8
+portier,doorkeeper,Concrete (picturable),People & roles,0,0,14,low,14
+positif,positive,Quality (adjective),Mind & knowledge,0,0,14,low,14
+possession,possession,Abstract,Money & trade,0,0,0,none,0
+poste,"post, mail",Concrete (picturable),Travel & transport,0,0,10,low,10
+posture,posture,Abstract,Body,0,0,0,none,0
+pot,pot,Concrete (picturable),Home & objects,14,6,0,high,14
+potage,soup,Concrete (picturable),Food & drink,0,4,13,medium,4
+pou,louse,Concrete (picturable),Animals,0,0,4,low,4
+poudre,powder,Concrete (picturable),Materials & minerals,0,7,0,medium,7
+poule,hen,Concrete (picturable),Animals,0,8,6,medium,8
+poulie,pulley,Concrete (picturable),Tools & crafts,0,6,24,medium,6
+pouls,pulse,Abstract,Body,0,0,13,low,13
+poumon,lung,Concrete (picturable),Body,0,13,10,medium,13
+poursuivre,pursue,Action (verb),Motion & actions,0,9,8,medium,9
+poussière,dust,Concrete (picturable),"Nature, sky & weather",0,0,7,low,7
+pouvoir,power,Abstract,Society & law,0,0,0,none,0
+prairie,meadow,Concrete (picturable),"Nature, sky & weather",0,0,3,low,3
+pratique,practice,Abstract,Mind & knowledge,0,0,6,low,6
+pré,"field, meadow",Concrete (picturable),"Nature, sky & weather",0,16,4,medium,16
+précédent,preceding,Quality (adjective),"Quantity, space & time",0,0,4,low,4
+prêcher,preach,Action (verb),Religion & the supernatural,0,0,21,low,21
+premier,first,Quality (adjective),"Quantity, space & time",0,0,8,low,8
+prendre,take,Action (verb),Motion & actions,0,26,35,medium,26
+préparer,prepare,Action (verb),Motion & actions,5,0,0,high,5
+près,near,Abstract,"Quantity, space & time",0,0,7,low,7
+présent,present; gift,Abstract,"Quantity, space & time",0,14,4,medium,14
+présider,preside,Action (verb),Society & law,0,0,5,low,5
+presse,press,Concrete (picturable),Tools & crafts,12,8,11,high,12
+presser,"squeeze, hurry",Action (verb),Motion & actions,0,0,14,low,14
+prêter,lend,Action (verb),Money & trade,0,10,7,medium,10
+prêtre,priest,Concrete (picturable),Religion & the supernatural,4,23,17,high,4
+preuve,proof,Abstract,Mind & knowledge,0,4,3,medium,4
+prier,pray,Action (verb),Religion & the supernatural,0,0,3,low,3
+prince,prince,Concrete (picturable),Society & law,0,0,2,low,2
+prison,prison,Concrete (picturable),Society & law,0,0,8,low,8
+prix,"price, prize",Abstract,Money & trade,10,8,5,high,10
+procédure,procedure,Abstract,Society & law,0,0,8,low,8
+produire,produce,Action (verb),Money & trade,0,0,6,low,6
+profane,profane,Quality (adjective),Religion & the supernatural,0,0,13,low,13
+profession,profession,Abstract,Society & law,0,0,0,none,0
+prohiber,prohibit,Action (verb),Society & law,0,0,14,low,14
+projet,project,Abstract,Mind & knowledge,0,0,7,low,7
+promenade,"walk, stroll",Abstract,Motion & actions,0,0,4,low,4
+prompt,quick,Quality (adjective),Motion & actions,0,0,12,low,12
+prononcer,pronounce,Action (verb),Language & the arts,0,0,4,low,4
+proposition,proposal,Abstract,Language & the arts,0,0,7,low,7
+propre,clean; own,Quality (adjective),Qualities,0,6,0,medium,6
+propriété,property,Abstract,Money & trade,0,4,0,medium,4
+protestant,Protestant,Concrete (picturable),Religion & the supernatural,0,0,18,low,18
+provision,supply,Concrete (picturable),Money & trade,0,0,20,low,20
+prune,plum,Concrete (picturable),Plants & farming,0,0,0,none,0
+puant,stinking,Quality (adjective),Qualities,0,0,4,low,4
+public,public,Quality (adjective),Society & law,0,0,9,low,9
+punition,punishment,Abstract,Society & law,0,0,5,low,5
+pur,pure,Quality (adjective),Qualities,0,0,5,low,5
+purger,purge,Action (verb),Health & medicine,0,0,0,none,0
+pus,pus,Concrete (picturable),Health & medicine,0,0,6,low,6
+pyrotechnie,fireworks,Concrete (picturable),Language & the arts,0,0,11,low,11
+quadrupède,quadruped,Concrete (picturable),Animals,0,0,12,low,12
+qualifier,qualify,Action (verb),Language & the arts,0,0,0,none,0
+qualité,quality,Abstract,Qualities,0,0,0,none,0
+quatre,four,Abstract,"Quantity, space & time",17,24,4,high,17
+question,question,Abstract,Language & the arts,9,0,18,high,9
+queue,"tail, queue",Concrete (picturable),Animals,14,7,9,high,14
+quille,"skittle, keel",Concrete (picturable),Language & the arts,0,0,9,low,9
+quinquina,cinchona,Concrete (picturable),Plants & farming,0,0,3,low,3
+racine,root,Concrete (picturable),Plants & farming,0,24,4,medium,24
+raconter,tell,Action (verb),Language & the arts,0,7,0,medium,7
+rage,"rabies, rage",Abstract,Feelings & character,0,0,8,low,8
+raie,stripe; ray (fish),Concrete (picturable),"Quantity, space & time",0,9,34,medium,9
+raisin,grape,Concrete (picturable),Plants & farming,9,0,0,high,9
+raison,reason,Abstract,Mind & knowledge,15,19,10,high,15
+rame,oar,Concrete (picturable),Travel & transport,0,0,5,low,5
+ranimer,revive,Action (verb),Health & medicine,0,0,0,none,0
+rapport,"report, relation",Abstract,Language & the arts,0,0,5,low,5
+ras,close-cropped,Quality (adjective),"Quantity, space & time",0,0,16,low,16
+rat,rat,Concrete (picturable),Animals,13,13,0,high,13
+rayon,"ray, shelf",Concrete (picturable),"Nature, sky & weather",0,0,4,low,4
+rebut,"scrap, reject",Concrete (picturable),Qualities,0,0,14,low,14
+recevoir,receive,Action (verb),Motion & actions,0,0,0,none,0
+recouvrer,recover,Action (verb),Money & trade,0,0,4,low,4
+recto,front of page,Concrete (picturable),Language & the arts,0,0,0,none,0
+recueil,collection,Concrete (picturable),Language & the arts,0,13,28,medium,13
+rédiger,draft (write),Action (verb),Language & the arts,0,0,9,low,9
+réduction,reduction,Abstract,"Quantity, space & time",0,0,11,low,11
+réfléchir,reflect,Action (verb),Mind & knowledge,0,0,4,low,4
+réfraction,refraction,Abstract,Mind & knowledge,0,0,0,none,0
+regard,gaze,Abstract,Body,0,5,0,medium,5
+régie,administration,Abstract,Society & law,0,0,6,low,6
+registre,register,Concrete (picturable),Language & the arts,18,7,0,high,18
+règle,"rule, ruler",Concrete (picturable),Society & law,0,5,8,medium,5
+regret,regret,Abstract,Feelings & character,5,19,5,high,5
+rein,kidney,Concrete (picturable),Body,9,0,8,high,9
+rejeton,offshoot,Concrete (picturable),Plants & farming,0,0,9,low,9
+relieur,bookbinder,Concrete (picturable),People & roles,0,0,0,none,0
+religion,religion,Abstract,Religion & the supernatural,0,13,5,medium,13
+remplacer,replace,Action (verb),Motion & actions,0,0,14,low,14
+renier,disown,Action (verb),Religion & the supernatural,0,0,8,low,8
+rente,annuity,Abstract,Money & trade,0,0,5,low,5
+renverser,knock over,Action (verb),Motion & actions,0,0,0,none,0
+répandre,"spill, spread",Action (verb),Motion & actions,11,0,14,high,11
+réparer,repair,Action (verb),Tools & crafts,0,21,13,medium,21
+répétition,repetition,Abstract,"Quantity, space & time",0,0,13,low,13
+répondre,answer,Action (verb),Language & the arts,0,8,10,medium,8
+repos,rest,Abstract,Body,0,0,19,low,19
+reptile,reptile,Concrete (picturable),Animals,0,9,1,medium,9
+république,republic,Concrete (picturable),Society & law,0,0,36,low,36
+réputation,reputation,Abstract,Society & law,0,0,0,none,0
+réseau,"network, mesh",Concrete (picturable),"Quantity, space & time",0,0,14,low,14
+résineux,resinous,Quality (adjective),Plants & farming,0,0,0,none,0
+résister,resist,Action (verb),Motion & actions,0,0,11,low,11
+respect,respect,Abstract,Feelings & character,7,4,0,high,7
+respiration,breathing,Abstract,Body,4,7,3,high,4
+ressortir,stand out,Action (verb),"Quantity, space & time",0,0,5,low,5
+reste,remainder,Abstract,"Quantity, space & time",0,5,0,medium,5
+restriction,restriction,Abstract,Society & law,0,0,4,low,4
+retenir,hold back,Action (verb),Motion & actions,0,0,13,low,13
+retour,return,Abstract,Motion & actions,0,0,0,none,0
+retraite,"retreat, retirement",Abstract,War & weapons,0,22,0,medium,22
+rhétorique,rhetoric,Abstract,Language & the arts,0,2,4,medium,2
+rhume,cold (illness),Abstract,Health & medicine,0,0,0,none,0
+riche,rich,Quality (adjective),Money & trade,0,0,8,low,8
+rideau,curtain,Concrete (picturable),Home & objects,0,0,10,low,10
+rire,laugh,Action (verb),Feelings & character,6,5,4,high,6
+rivage,shore,Concrete (picturable),"Nature, sky & weather",0,0,0,none,0
+rival,rival,Concrete (picturable),People & roles,0,0,11,low,11
+rivière,river,Concrete (picturable),"Nature, sky & weather",0,0,0,none,0
+roc,rock,Concrete (picturable),"Nature, sky & weather",0,0,21,low,21
+roi,king,Concrete (picturable),Society & law,0,9,0,medium,9
+rond,round,Quality (adjective),"Quantity, space & time",0,0,0,none,0
+ronger,gnaw,Action (verb),Motion & actions,0,0,20,low,20
+roseau,reed,Concrete (picturable),Plants & farming,8,0,4,high,8
+rot,belch,Abstract,Body,0,0,23,low,23
+rôtir,roast,Action (verb),Food & drink,0,0,0,none,0
+roue,wheel,Concrete (picturable),Travel & transport,40,18,5,high,40
+rouge,red,Quality (adjective),Qualities,12,8,6,high,12
+rouleau,"roll, roller",Concrete (picturable),Tools & crafts,0,1,4,medium,1
+ruban,ribbon,Concrete (picturable),Clothing & textiles,4,0,6,high,4
+rue,street,Concrete (picturable),Places & buildings,0,0,4,low,4
+ruse,cunning,Abstract,Feelings & character,0,10,0,medium,10
+sable,sand,Concrete (picturable),"Nature, sky & weather",0,0,9,low,9
+sabre,sabre,Concrete (picturable),War & weapons,0,0,8,low,8
+sac,bag,Concrete (picturable),Home & objects,0,0,6,low,6
+sacrement,sacrament,Concrete (picturable),Religion & the supernatural,10,0,0,high,10
+safran,saffron,Concrete (picturable),Plants & farming,4,0,4,high,4
+saillie,"projection, ledge",Concrete (picturable),"Quantity, space & time",0,0,0,none,0
+saint,saint,Concrete (picturable),Religion & the supernatural,0,23,7,medium,23
+saisie,seizure,Abstract,Society & law,0,4,4,medium,4
+saison,season,Abstract,"Quantity, space & time",0,0,0,none,0
+salade,salad,Concrete (picturable),Food & drink,0,0,0,none,0
+salaire,wage,Abstract,Money & trade,0,5,5,medium,5
+sale,dirty,Quality (adjective),Qualities,0,6,0,medium,6
+salive,saliva,Concrete (picturable),Body,0,8,0,medium,8
+salpêtre,saltpetre,Concrete (picturable),Materials & minerals,0,0,0,none,0
+saluer,greet,Action (verb),Society & law,0,8,0,medium,8
+sang,blood,Concrete (picturable),Body,0,5,0,medium,5
+sanglier,wild boar,Concrete (picturable),Animals,11,0,6,high,11
+santé,health,Abstract,Health & medicine,0,0,14,low,14
+sas,sieve; airlock,Concrete (picturable),Tools & crafts,0,0,4,low,4
+saut,jump,Abstract,Motion & actions,0,0,0,none,0
+sauterelle,grasshopper,Concrete (picturable),Animals,0,4,16,medium,4
+sauvage,wild,Quality (adjective),"Nature, sky & weather",16,0,12,high,16
+savon,soap,Concrete (picturable),Home & objects,9,0,16,high,9
+sceau,seal (stamp),Concrete (picturable),Society & law,0,0,13,low,13
+scie,saw,Concrete (picturable),Tools & crafts,16,0,11,high,16
+science,science,Abstract,Mind & knowledge,0,4,5,medium,4
+sculpture,sculpture,Concrete (picturable),Language & the arts,0,0,16,low,16
+seau,bucket,Concrete (picturable),Home & objects,0,0,2,low,2
+sec,dry,Quality (adjective),"Nature, sky & weather",0,0,0,none,0
+secours,help,Abstract,Feelings & character,0,10,9,medium,10
+secret,secret,Abstract,Mind & knowledge,0,0,0,none,0
+secte,sect,Concrete (picturable),Religion & the supernatural,0,0,6,low,6
+sédition,sedition,Abstract,Society & law,0,0,0,none,0
+séduire,seduce,Action (verb),Feelings & character,0,0,0,none,0
+sel,salt,Concrete (picturable),Food & drink,33,6,12,high,33
+selle,saddle,Concrete (picturable),Travel & transport,8,0,10,high,8
+semblable,similar,Quality (adjective),Qualities,0,4,2,medium,4
+semence,seed,Concrete (picturable),Plants & farming,0,0,4,low,4
+sensation,sensation,Abstract,Body,0,0,11,low,11
+sentiment,feeling,Abstract,Feelings & character,0,0,0,none,0
+séparer,separate,Action (verb),Motion & actions,4,10,7,high,4
+serpent,snake,Concrete (picturable),Animals,6,15,7,high,6
+serrer,squeeze,Action (verb),Motion & actions,0,0,2,low,2
+serrure,lock,Concrete (picturable),Home & objects,0,5,9,medium,5
+servir,serve,Action (verb),Society & law,0,0,0,none,0
+seul,alone,Quality (adjective),"Quantity, space & time",0,5,8,medium,5
+sexe,sex,Abstract,Body,0,0,11,low,11
+siège,seat; siege,Concrete (picturable),Home & objects,0,0,0,none,0
+signature,signature,Concrete (picturable),Language & the arts,0,0,9,low,9
+signe,sign,Concrete (picturable),Language & the arts,13,0,15,high,13
+signifier,mean,Action (verb),Language & the arts,0,0,1,low,1
+silence,silence,Abstract,Language & the arts,0,0,10,low,10
+simple,simple,Quality (adjective),Qualities,0,0,19,low,19
+singe,monkey,Concrete (picturable),Animals,0,0,12,low,12
+six,six,Abstract,"Quantity, space & time",0,0,21,low,21
+société,society,Abstract,Society & law,0,11,8,medium,11
+soie,silk,Concrete (picturable),Clothing & textiles,0,0,0,none,0
+soin,care,Abstract,Feelings & character,0,20,0,medium,20
+soir,evening,Abstract,"Quantity, space & time",0,0,12,low,12
+sol,"ground, soil",Concrete (picturable),"Nature, sky & weather",0,0,20,low,20
+soldat,soldier,Concrete (picturable),War & weapons,7,14,4,high,7
+soleil,sun,Concrete (picturable),"Nature, sky & weather",0,0,4,low,4
+solide,solid,Quality (adjective),Materials & minerals,0,0,0,none,0
+sommeil,sleep,Abstract,Body,0,3,7,medium,3
+son,sound; bran,Abstract,Language & the arts,1,0,4,high,1
+sortir,go out,Action (verb),Motion & actions,0,30,11,medium,30
+sot,fool,Concrete (picturable),People & roles,7,6,5,high,7
+sou,penny,Concrete (picturable),Money & trade,0,0,0,none,0
+soufflet,bellows; slap,Concrete (picturable),Tools & crafts,0,8,8,medium,8
+souffrir,suffer,Action (verb),Feelings & character,0,0,8,low,8
+soufre,sulphur,Concrete (picturable),Materials & minerals,0,0,13,low,13
+soulier,shoe,Concrete (picturable),Clothing & textiles,0,0,9,low,9
+source,"spring, source",Concrete (picturable),"Nature, sky & weather",0,8,0,medium,8
+sourd,deaf,Quality (adjective),Body,0,0,6,low,6
+soutenir,support,Action (verb),Motion & actions,0,7,0,medium,7
+spirituel,"spiritual, witty",Quality (adjective),Religion & the supernatural,0,0,15,low,15
+stérile,sterile,Quality (adjective),"Nature, sky & weather",0,4,7,medium,4
+style,style,Abstract,Language & the arts,9,35,4,high,9
+subit,sudden,Quality (adjective),"Quantity, space & time",0,0,20,low,20
+suc,"sap, juice",Concrete (picturable),Plants & farming,0,0,4,low,4
+sucer,suck,Action (verb),Body,0,0,9,low,9
+sucre,sugar,Concrete (picturable),Food & drink,64,4,0,high,64
+sud,south,Abstract,"Quantity, space & time",0,0,4,low,4
+sueur,sweat,Concrete (picturable),Body,0,0,5,low,5
+suffrage,vote,Abstract,Society & law,0,0,0,none,0
+suie,soot,Concrete (picturable),"Nature, sky & weather",0,0,0,none,0
+suite,"sequel, retinue",Abstract,"Quantity, space & time",0,6,7,medium,6
+supérieur,"superior, upper",Quality (adjective),"Quantity, space & time",0,0,14,low,14
+supplément,supplement,Abstract,"Quantity, space & time",0,0,0,none,0
+supplice,"torment, execution",Abstract,Society & law,0,0,4,low,4
+supporter,"bear, endure",Action (verb),Feelings & character,0,0,5,low,5
+sûr,"sure, safe",Quality (adjective),Mind & knowledge,0,0,0,none,0
+sutures,sutures,Concrete (picturable),Health & medicine,0,8,0,medium,8
+syncope,fainting,Abstract,Health & medicine,0,0,0,none,0
+tabac,tobacco,Concrete (picturable),Plants & farming,17,13,12,high,17
+table,table,Concrete (picturable),Home & objects,0,0,7,low,7
+tache,stain,Concrete (picturable),Qualities,5,12,0,high,5
+tailler,"cut, trim",Action (verb),Tools & crafts,0,9,5,medium,9
+tailleur,tailor,Concrete (picturable),People & roles,0,10,8,medium,10
+tambour,drum,Concrete (picturable),Language & the arts,7,0,0,high,7
+tamis,sieve,Concrete (picturable),Tools & crafts,0,5,6,medium,5
+tan,tanbark,Concrete (picturable),Materials & minerals,0,0,13,low,13
+tapis,carpet,Concrete (picturable),Home & objects,0,0,7,low,7
+tard,late,Abstract,"Quantity, space & time",0,0,4,low,4
+tartre,tartar,Concrete (picturable),Materials & minerals,0,4,0,medium,4
+tas,pile,Concrete (picturable),"Quantity, space & time",18,0,0,high,18
+teindre,dye,Action (verb),Clothing & textiles,0,0,0,none,0
+teint,complexion,Abstract,Body,0,0,15,low,15
+témoin,witness,Concrete (picturable),Society & law,0,4,4,medium,4
+tempérament,temperament,Abstract,Feelings & character,0,15,13,medium,15
+temps,time; weather,Abstract,"Quantity, space & time",0,11,4,medium,11
+tenir,hold,Action (verb),Motion & actions,0,21,25,medium,21
+tentation,temptation,Abstract,Religion & the supernatural,0,0,0,none,0
+tenter,"tempt, try",Action (verb),Feelings & character,0,0,5,low,5
+terne,dull,Quality (adjective),Qualities,0,0,9,low,9
+terre,"earth, land",Concrete (picturable),"Nature, sky & weather",51,89,41,high,51
+testament,will (legal),Concrete (picturable),Society & law,0,0,9,low,9
+tête,head,Concrete (picturable),Body,0,7,23,medium,7
+thé,tea,Concrete (picturable),Food & drink,8,4,0,high,8
+théâtre,theatre,Concrete (picturable),Language & the arts,0,0,9,low,9
+théologie,theology,Abstract,Religion & the supernatural,0,6,0,medium,6
+tic,tic,Abstract,Body,0,0,17,low,17
+tige,stem,Concrete (picturable),Plants & farming,12,51,4,high,12
+tir,shooting,Abstract,War & weapons,0,0,7,low,7
+tirer,"pull, shoot",Action (verb),Motion & actions,0,4,5,medium,4
+tissu,fabric,Concrete (picturable),Clothing & textiles,16,8,11,high,16
+titre,title,Abstract,Society & law,0,26,12,medium,26
+toilette,"grooming, toilet",Concrete (picturable),Clothing & textiles,0,0,11,low,11
+toit,roof,Concrete (picturable),Places & buildings,2,16,15,high,2
+tomber,fall,Action (verb),Motion & actions,0,11,7,medium,11
+ton,tone,Abstract,Language & the arts,0,0,8,low,8
+tonneau,barrel,Concrete (picturable),Home & objects,24,5,0,high,24
+tordre,twist,Action (verb),Motion & actions,0,14,4,medium,14
+torrent,torrent,Concrete (picturable),"Nature, sky & weather",0,0,0,none,0
+tortue,tortoise,Concrete (picturable),Animals,5,0,0,high,5
+torture,torture,Abstract,Society & law,0,0,0,none,0
+toucher,touch,Action (verb),Body,0,0,0,none,0
+touffe,tuft,Concrete (picturable),Plants & farming,0,0,4,low,4
+tour,tower; turn,Concrete (picturable),Places & buildings,0,10,0,medium,10
+tourmenter,torment,Action (verb),Feelings & character,0,0,5,low,5
+tourner,turn,Action (verb),Motion & actions,0,0,8,low,8
+tout,all,Abstract,"Quantity, space & time",0,5,17,medium,5
+trace,"trace, track",Concrete (picturable),"Quantity, space & time",0,0,0,none,0
+tracer,"draw, trace",Action (verb),Language & the arts,0,3,4,medium,3
+train,"train, pace",Concrete (picturable),Travel & transport,7,0,0,high,7
+tranquillité,tranquillity,Abstract,Feelings & character,0,0,0,none,0
+transparent,transparent,Quality (adjective),Qualities,0,0,12,low,12
+transport,transport,Abstract,Travel & transport,0,0,0,none,0
+travail,work,Abstract,Society & law,0,23,4,medium,23
+traverser,cross,Action (verb),Motion & actions,0,0,21,low,21
+tréfilerie,wire-drawing works,Concrete (picturable),Tools & crafts,0,0,0,none,0
+trembler,tremble,Action (verb),Motion & actions,0,0,6,low,6
+tricot,knitting,Concrete (picturable),Clothing & textiles,0,0,8,low,8
+trinité,Trinity,Abstract,Religion & the supernatural,0,0,11,low,11
+tromper,deceive,Action (verb),Feelings & character,0,0,6,low,6
+trompette,trumpet,Concrete (picturable),Language & the arts,7,0,5,high,7
+tronçon,"section, stump",Concrete (picturable),"Quantity, space & time",0,0,0,none,0
+trouble,"turmoil, cloudy",Abstract,Feelings & character,0,0,0,none,0
+troupe,troop,Concrete (picturable),War & weapons,0,14,14,medium,14
+trouver,find,Action (verb),Motion & actions,0,22,5,medium,22
+tuer,kill,Action (verb),War & weapons,0,0,7,low,7
+tumeur,tumour,Concrete (picturable),Health & medicine,0,13,0,medium,13
+turc,Turk,Concrete (picturable),People & roles,0,0,0,none,0
+tuteur,guardian,Concrete (picturable),People & roles,0,0,6,low,6
+tuyau,"pipe, tube",Concrete (picturable),Tools & crafts,0,4,9,medium,4
+tyran,tyrant,Concrete (picturable),Society & law,0,0,3,low,3
+ulcère,ulcer,Concrete (picturable),Health & medicine,18,3,6,high,18
+uni,"united, plain",Quality (adjective),Qualities,0,6,7,medium,6
+université,university,Concrete (picturable),Places & buildings,0,0,4,low,4
+urgent,urgent,Quality (adjective),"Quantity, space & time",0,0,5,low,5
+urine,urine,Concrete (picturable),Body,0,0,9,low,9
+usurper,usurp,Action (verb),Society & law,0,0,3,low,3
+utile,useful,Quality (adjective),Qualities,0,0,25,low,25
+vain,vain,Quality (adjective),Feelings & character,6,15,5,high,6
+vainqueur,victor,Concrete (picturable),War & weapons,0,0,16,low,16
+vaisseau,"vessel, ship",Concrete (picturable),Travel & transport,5,0,5,high,5
+vaisselle,dishes,Concrete (picturable),Home & objects,0,0,12,low,12
+val,valley,Concrete (picturable),"Nature, sky & weather",0,7,0,medium,7
+valet,"servant, valet",Concrete (picturable),People & roles,26,11,5,high,26
+vanter,boast,Action (verb),Language & the arts,0,10,7,medium,10
+vapeur,steam,Concrete (picturable),"Nature, sky & weather",0,0,13,low,13
+varié,varied,Quality (adjective),Qualities,0,0,0,none,0
+vase,vase; silt,Concrete (picturable),Home & objects,5,11,13,high,5
+veau,calf,Concrete (picturable),Animals,0,6,3,medium,6
+veille,"eve, wakefulness",Abstract,"Quantity, space & time",0,4,4,medium,4
+veiller,"stay awake, watch",Action (verb),Body,0,0,12,low,12
+veine,vein; luck,Concrete (picturable),Body,0,0,7,low,7
+vendre,sell,Action (verb),Money & trade,0,0,3,low,3
+vénérien,venereal,Quality (adjective),Health & medicine,0,0,0,none,0
+vent,wind,Concrete (picturable),"Nature, sky & weather",10,18,0,high,10
+ver,worm,Concrete (picturable),Animals,0,3,0,medium,3
+verbe,verb,Abstract,Language & the arts,0,0,0,none,0
+verbosité,wordiness,Abstract,Language & the arts,0,0,0,none,0
+verge,rod,Concrete (picturable),Tools & crafts,0,0,10,low,10
+vérifier,check,Action (verb),Mind & knowledge,0,0,24,low,24
+vérité,truth,Abstract,Mind & knowledge,0,0,0,none,0
+verre,glass,Concrete (picturable),Materials & minerals,0,38,0,medium,38
+version,translation,Abstract,Language & the arts,0,0,21,low,21
+vert,green,Quality (adjective),Qualities,0,17,9,medium,17
+vertu,virtue,Abstract,Feelings & character,0,0,22,low,22
+vessie,bladder,Concrete (picturable),Body,0,0,9,low,9
+vétérinaire,vet,Concrete (picturable),Animals,0,0,0,none,0
+viande,meat,Concrete (picturable),Food & drink,0,5,4,medium,5
+vice,vice,Abstract,Feelings & character,0,9,5,medium,9
+victime,victim,Concrete (picturable),People & roles,0,0,14,low,14
+vide,empty,Quality (adjective),"Quantity, space & time",0,10,0,medium,10
+vie,life,Abstract,Body,10,9,8,high,10
+vierge,virgin,Concrete (picturable),Religion & the supernatural,0,0,28,low,28
+vieux,old,Quality (adjective),People & roles,0,0,6,low,6
+vif,lively,Quality (adjective),Feelings & character,0,13,12,medium,13
+vigne,vine,Concrete (picturable),Plants & farming,20,6,8,high,20
+vil,vile,Quality (adjective),Qualities,0,7,10,medium,7
+ville,town,Concrete (picturable),Places & buildings,0,9,0,medium,9
+vin,wine,Concrete (picturable),Food & drink,23,19,2,high,23
+violence,violence,Abstract,War & weapons,0,0,5,low,5
+violer,violate,Action (verb),Society & law,0,0,0,none,0
+violon,violin,Concrete (picturable),Language & the arts,14,25,0,high,14
+virilité,virility,Abstract,Body,0,0,4,low,4
+vis,screw,Concrete (picturable),Tools & crafts,6,4,12,high,6
+visage,face,Concrete (picturable),Body,0,0,0,none,0
+visible,visible,Quality (adjective),Body,0,0,0,none,0
+vitre,windowpane,Concrete (picturable),Places & buildings,0,0,9,low,9
+vogue,fashion,Abstract,Clothing & textiles,0,0,17,low,17
+voie,"way, track",Concrete (picturable),Travel & transport,0,0,3,low,3
+voile,sail; veil,Concrete (picturable),Travel & transport,0,20,4,medium,20
+voir,see,Action (verb),Body,0,12,3,medium,12
+voiture,"carriage, car",Concrete (picturable),Travel & transport,18,7,0,high,18
+voix,voice,Abstract,Language & the arts,0,0,5,low,5
+vol,flight; theft,Abstract,Motion & actions,0,0,0,none,0
+volant,shuttlecock; flywheel,Concrete (picturable),Language & the arts,0,0,0,none,0
+voler,fly; steal,Action (verb),Motion & actions,0,0,0,none,0
+voleur,thief,Concrete (picturable),People & roles,9,0,5,high,9
+volonté,will,Abstract,Mind & knowledge,7,11,5,high,7
+vomir,vomit,Action (verb),Body,0,0,7,low,7
+vorace,voracious,Quality (adjective),Food & drink,0,8,4,medium,8
+voûte,vault,Concrete (picturable),Places & buildings,14,0,0,high,14
+voyage,journey,Abstract,Travel & transport,0,5,0,medium,5
+vrai,true,Quality (adjective),Mind & knowledge,0,10,6,medium,10
+zèle,zeal,Abstract,Feelings & character,0,0,0,none,0
+zizanie,discord,Abstract,Society & law,0,0,0,none,0
+zodiaque,zodiac,Concrete (picturable),"Nature, sky & weather",0,0,4,low,4
+œil,eye,Concrete (picturable),Body,0,9,10,medium,9

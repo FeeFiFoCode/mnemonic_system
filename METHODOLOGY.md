@@ -56,10 +56,18 @@ Conventions:
 - **Checked against the 3,798 judged high-band rows:** it catches 105 of 350 *no* rows (30%) and wrongly removes 12 of 3,038 *yes* rows (0.4%). High-band accuracy after filtering is **88.0%** (from 85.4%).
 - **Tried and rejected:** a threshold of under 8 letters caught more junk (131 *no*) but removed 45 *yes* rows with short valid definitions (sabot → toupie, terroir → cru).
 
+## 2026-12-09 · Step 6: Accent fix and coverage table
+
+- **Fix:** `boissiere_extract.py` now matches headwords with accents kept, and falls back to accent-stripped matching only when that's unambiguous. Only two pairs actually collided: côte/côté and péché/pêche. The rerun gives 32,646 links across 1,380 headwords, with junk flags unchanged (2,357).
+- **Script:** `scripts/coverage.py` gives one row per headword, counting its non-junk words in each band, its best available band, and how many words are usable at that band. Output: `data/headword_coverage.csv`.
+- **Result:** of 1,573 headwords, 594 have high-band words, 336 only medium, 449 only low, and 194 have no words.
+- **Trend:** high-band words cluster. 594 headwords hold all 11,296 non-junk high words, with a median of about 14 each. That's because a headword's whole scanned block tends to score well or badly together. Coverage across fields is fairly even, about 20–50% per field.
+- **Note:** the earlier judged files in `data/checks/` refer to the pre-fix extraction. Row-level verdicts still apply by (headword, word), but the band accuracies weren't re-measured after this rerun.
+
 ---
 
 ## Open items
-1. Fix the accent-stripping bug in the extraction, then rerun steps 2 and 5.
+1. ~~Fix the accent-stripping bug~~ (done, step 6). Recover words for the 979 headwords with no high-band words: check only their medium-band words first.
 2. Split homograph headwords (GRAVE vs GRAVER, etc.) and drop misread ones (COI).
 3. Recover the missing headwords and subgroup numbers.
 4. Tag each kept word's relation to its headword (material, kind or part, maker, purpose, person, action, place, idiom), which maps onto Aristotle's four causes, then derive Person, Action and Object.
