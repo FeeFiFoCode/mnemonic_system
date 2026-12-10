@@ -68,12 +68,13 @@ Conventions:
 
 - **Why:** the owner wants roots grounded in things they actually live with, not only in Boissière. Every item here was named by the owner.
 - **File:** `data/pao/kitchen_roots_v0.csv`, one row per item, with category and subcategory (a practical culinary and materials schema, not strict botany), French, a Toki Pona draft, the Boissière headword and how it was matched, a status, the four causes (material, formal, efficient, final) and Person / Action / Object.
-- **Status values:** `root` (61, with cloth, wax and cardboard), `variant` (folds into a root), `preparation` (better as an action or scene), `collapsed` (generic tea becomes the action "steeping"), `excluded` (the owner's call, or not a plant).
+- **Status values:** `root` (62, with cloth, wax, cardboard and loofah/sponge), `variant` (folds into a root), `preparation` (better as an action or scene), `collapsed` (generic tea becomes the action "steeping"), `excluded` (the owner's call, or not a plant).
 - **Rules adopted:**
   1. Categories follow how the owner pictures and uses things.
   2. An item gets its own root only if it has its own sensory signature. Beans and spices stay single group roots unless one carries real meaning.
   3. **Every root gets its own action, person and object.** A script check finds no duplicates across the 58.
   4. Pick the distinctive cause, not the generic one ("to be eaten" collapses every fruit).
+  5. **Polysemy is allowed** where it helps: one root can cover two related things (loofah / sponge). Record such cases in the `note` column.
 - **Boissière links:** 22 items are headwords themselves; 5 are words inside a group (pumpkin, cucumber and watermelon under COURGE, sesame under HUILE, cinnamon under ÉCORCE); potato is under POMME; the rest were hand-matched to the nearest headword.
 - **Toki Pona:** only the base words (kili, kasi, pan, soko, namako, kiwen, telo, ko, selo) are official; the compounds are drafts. 23 of the first 50 roots fall under *kili*, so as one field it's overloaded.
 
