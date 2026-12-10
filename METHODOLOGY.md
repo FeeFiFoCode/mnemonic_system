@@ -109,6 +109,12 @@ It is no longer the main source, and the extracted-word accuracy work (steps 2â€
 - **Owner's rule:** a word for a number must contain **only that number's consonant sounds**, with any vowels around them (and h, w, y ignored). So *sand* is 021, not 0, and *ice*, *sea* and *Oz* are 0.
 - **Draft PAO for 0:** Oz (person) saws (action) ice (object). Other S and Z candidates are listed, and where one also exists in the roots list it's linked (soy to soybean, sew to cloth, hose to water), so the two systems can share images.
 
+## 2026-12-09 Â· Step 9: Reference folder for word norms
+
+- **Folder:** `references/`. Its README lists four studies (Brysbaert 2014 concreteness, Warriner 2013 valence/arousal/dominance, Glasgow Norms 2019, SUBTLEX-US 2009), with links to open copies of the papers.
+- **Datasets** (`references/datasets/`) were fetched only from GitHub and npm mirrors, because the authors' own sites can't be reached from this workspace. The Glasgow file is a 4,682-word subset, not the full 5,553.
+- **Purpose:** a planned "potency" score for candidate words (imageability or concreteness, plus arousal, adjusted for frequency). Not built yet.
+
 ---
 
 ## Open items
