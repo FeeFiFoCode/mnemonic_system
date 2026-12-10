@@ -64,6 +64,19 @@ Conventions:
 - **Trend:** high-band words cluster. 594 headwords hold all 11,296 non-junk high words, with a median of about 14 each. That's because a headword's whole scanned block tends to score well or badly together. Coverage across fields is fairly even, about 20–50% per field.
 - **Note:** the earlier judged files in `data/checks/` refer to the pre-fix extraction. Row-level verdicts still apply by (headword, word), but the band accuracies weren't re-measured after this rerun.
 
+## 2026-12-09 · Step 7: Kitchen and materials roots (hand-built, grounded)
+
+- **Why:** the owner wants roots grounded in things they actually live with, not only in Boissière. Every item here was named by the owner.
+- **File:** `data/pao/kitchen_roots_v0.csv`, one row per item, with category and subcategory (a practical culinary and materials schema, not strict botany), French, a Toki Pona draft, the Boissière headword and how it was matched, a status, the four causes (material, formal, efficient, final) and Person / Action / Object.
+- **Status values:** `root` (58), `variant` (folds into a root), `preparation` (better as an action or scene), `collapsed` (generic tea becomes the action "steeping"), `excluded` (the owner's call, or not a plant).
+- **Rules adopted:**
+  1. Categories follow how the owner pictures and uses things.
+  2. An item gets its own root only if it has its own sensory signature. Beans and spices stay single group roots unless one carries real meaning.
+  3. **Every root gets its own action, person and object.** A script check finds no duplicates across the 58.
+  4. Pick the distinctive cause, not the generic one ("to be eaten" collapses every fruit).
+- **Boissière links:** 22 items are headwords themselves; 5 are words inside a group (pumpkin, cucumber and watermelon under COURGE, sesame under HUILE, cinnamon under ÉCORCE); potato is under POMME; the rest were hand-matched to the nearest headword.
+- **Toki Pona:** only the base words (kili, kasi, pan, soko, namako, kiwen, telo, ko, selo) are official; the compounds are drafts. 23 of the first 50 roots fall under *kili*, so as one field it's overloaded.
+
 ---
 
 ## Open items

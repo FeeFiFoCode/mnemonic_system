@@ -1,65 +1,73 @@
-category,subcategory,item,french,toki_pona,boissiere_headword,headword_link,status,note
-Fruits,berries,blueberry,myrtille,kili laso lili,fruit,nearest headword (hand-matched),root,
-Fruits,berries,strawberry,fraise,kili loje lili,fraise,is a headword,root,
-Fruits,stone fruits,plum,prune,kili loje laso,prune,is a headword,root,
-Fruits,stone fruits,peach,pêche,kili jelo suwi,pêche,is a headword,root,
-Fruits,stone fruits,mango,mangue,kili jelo pi ma seli,fruit,nearest headword (hand-matched),root,botanically a drupe; pictured as tropical
-Fruits,citrus,orange,orange,kili jelo loje,fruit,nearest headword (hand-matched),root,
-Fruits,citrus,lemon,citron,kili jelo,citron,is a headword,root,you have lemon juice
-Fruits,citrus,lime,limon,kili laso,citron,nearest headword (hand-matched),root,you have lime juice
-Fruits,tropical,banana,banane,kili palisa jelo,fruit,nearest headword (hand-matched),root,
-Fruits,tropical,coconut,coco,kili kiwen,palmier,nearest headword (hand-matched),root,
-Gourds and melons,melons,watermelon,pastèque,kili telo suli,courge,"word under it (low band, unchecked)",root,
-Gourds and melons,winter squash,pumpkin,citrouille,kili suli jelo,courge,"word under it (high band, unchecked)",root,
-Gourds and melons,winter squash,squash,courge,kili jelo kiwen,courge,is a headword,root,
-Gourds and melons,cucumbers,cucumber,concombre,kili laso palisa,courge,"word under it (high band, unchecked)",root,
-Roots and tubers,true tubers,potato,pomme de terre,kili ma,pomme,listed under pomme (pomme de terre),root,swollen underground stem
-Roots and tubers,tuberous roots,sweet potato,patate,kili ma suwi,racine,nearest headword (hand-matched),root,
-Roots and tubers,taproots,carrot,carotte,kili ma jelo,racine,nearest headword (hand-matched),root,
-Roots and tubers,taproots,radish,,,,,excluded,you said no
-Alliums,bulbs,garlic,ail,kili walo seli,ail,is a headword,root,
-Alliums,bulbs,onion,oignon,kili sike pi telo oko,oignon,is a headword,root,
-Brassicas,leafy,kale,chou,kasi laso moku,chou,is a headword,root,
-Brassicas,leafy,arugula,roquette,kasi lili seli,herbe,nearest headword (hand-matched),root,
-Brassicas,flowering,broccoli,brocoli,kasi laso sike,chou,nearest headword (hand-matched),root,
-Brassicas,seeds,mustard,moutarde,namako jelo,graine,nearest headword (hand-matched),root,seed and condiment as one root
-Leafy greens and herbs,greens,spinach,épinard,kasi laso telo,légume,nearest headword (hand-matched),root,amaranth family; not a brassica
-Leafy greens and herbs,herbs,parsley,persil,kasi lili pi namako,herbe,nearest headword (hand-matched),root,
-Leafy greens and herbs,flowers,lavender,lavande,kasi laso loje pi kon pona,fleur,nearest headword (hand-matched),root,
-Leafy greens and herbs,flowers,hibiscus,ketmie,kasi loje suli,fleur,nearest headword (hand-matched),root,
-Leafy greens and herbs,flowers,chamomile,camomille,kasi jelo walo pi lape,fleur,nearest headword (hand-matched),root,
-Leafy greens and herbs,herbs,spearmint,menthe,kasi pi kon lete,herbe,nearest headword (hand-matched),root,
-Leafy greens and herbs,herbs,catnip,cataire,kasi pi soweli lili,chat,nearest headword (hand-matched),root,
-Legumes,beans,beans (group),haricot,pan sike,fève,nearest headword (hand-matched),root,group root; promote a single one only if it carries real meaning
-Legumes,soy,soybean,soja,pan sike walo,fève,nearest headword (hand-matched),root,
-Legumes,soy,miso,,,,,preparation,fermenting soy: an action or scene
-Legumes,soy,textured soy protein,,,,,preparation,extruded soy
-Legumes,groundnuts,peanut,arachide,kili kiwen ma,graine,nearest headword (hand-matched),root,
-Legumes,groundnuts,peanut butter powder,,,,,preparation,folds into peanut
-Nuts,tree nuts,almond,amande,kili kiwen lili,amande,is a headword,root,
-Nuts,tree nuts,walnut,noix,kili kiwen lawa,noix,is a headword,root,
-Seeds,oil seeds,sesame,sésame,pan lili walo,huile,word under it (confirmed),root,
-Seeds,oil seeds,black sesame,,,,,variant,colour variant of sesame
-Seeds,oil seeds,sunflower seed,tournesol,pan pi kasi suno,graine,nearest headword (hand-matched),root,
-Seeds,oil seeds,flax,lin,pan lili pi linja,lin,is a headword,root,
-Seeds,oil seeds,flax meal,,,,,variant,milled flax
-Seeds,gel seeds,chia,chia,pan lili pi telo ko,graine,nearest headword (hand-matched),root,
-Seeds,gel seeds,psyllium husk,psyllium,kasi pi telo ko,graine,nearest headword (hand-matched),root,
-Seeds,hemp,hemp hearts,chanvre,pan pi kasi linja,chanvre,is a headword,root,shelled hemp seed
-Grains,cereals,oats,avoine,pan pi soweli tawa,avoine,is a headword,root,
-Grains,cereals,groats,,,,,variant,hulled whole oats (or buckwheat groats)
-Fungi,mushrooms,white mushroom,champignon,soko walo,champignon,is a headword,root,
-Fungi,mushrooms,brown mushroom,,,,,variant,same species as white (cremini)
-Fungi,mushrooms,king oyster,pleurote,soko suli,champignon,nearest headword (hand-matched),root,
-Fungi,mushrooms,lion's mane,hydne,soko pi linja walo,champignon,nearest headword (hand-matched),root,
-Fungi,yeasts,nutritional yeast,levure,ko jelo,ferment,nearest headword (hand-matched),root,
-Spices,bark,cinnamon,cannelle,selo kasi suwi,écorce,word under it (confirmed),root,
-Spices,seeds,nutmeg,muscade,kili kiwen namako,épice,nearest headword (hand-matched),root,
-Spices,other,spices (group),épice,namako,épice,is a headword,root,group root; promote a single one only if it carries real meaning
-Brews,coffee,coffee,café,telo pimeja,café,is a headword,root,
-Brews,tea,tea (generic),,,,,collapsed,"teas become steeping, an action"
-Brews,tea,matcha,,,,,excluded,you said no
-Brews,preparations,chai,,,,,preparation,spiced milky pot: a scene
-Brews,preparations,yerba mate,,,,,preparation,gourd and metal straw: a scene
-Other,supplements,protein powder,,,,,excluded,processed; no plant identity
-Other,supplements,creatine,,,,,excluded,not a plant
+category,subcategory,item,french,toki_pona,boissiere_headword,headword_link,status,material,formal,efficient,final,person,action,object,note
+Fruits,berries,blueberry,myrtille,kili laso lili,fruit,nearest headword (hand-matched),root,blue skin and tiny seeds,small round bush berry,blueberry bush,stain and sweeten,berry raker on a hillside,rakes,blueberry,
+Fruits,berries,strawberry,fraise,kili loje lili,fraise,is a headword,root,red flesh with seeds outside,low-growing heart-shaped berry,runners of the strawberry plant,be hulled and dipped,strawberry picker on her knees,hulls,strawberry,
+Fruits,stone fruits,plum,prune,kili loje laso,prune,is a headword,root,juicy flesh round a stone,oval stone fruit,plum tree,dry into prunes,prune drier,shakes the tree,plum,
+Fruits,stone fruits,peach,pêche,kili jelo suwi,pêche,is a headword,root,fuzzy skin and soft flesh,round stone fruit with a cleft,peach tree,bruise and drip,peach farmer,blushes and bruises,peach,
+Fruits,stone fruits,mango,mangue,kili jelo pi ma seli,fruit,nearest headword (hand-matched),root,fibrous orange flesh round a flat stone,tropical drupe,mango tree,be cut into a hedgehog,street vendor,scores a hedgehog,mango,botanically a drupe; pictured as tropical
+Fruits,citrus,orange,orange,kili jelo loje,fruit,nearest headword (hand-matched),root,segments in a peel,round citrus,orange grove,be peeled in one spiral,orchard juicer,peels in a spiral,orange,
+Fruits,citrus,lemon,citron,kili jelo,citron,is a headword,root,sour juice and zest,yellow citrus,lemon tree,be squeezed,lemonade seller,squeezes,lemon,you have lemon juice
+Fruits,citrus,lime,limon,kili laso,citron,nearest headword (hand-matched),root,sharp green juice,small green citrus,lime tree,be wedged into a glass,bartender,wedges into a glass,lime,you have lime juice
+Fruits,tropical,banana,banane,kili palisa jelo,fruit,nearest headword (hand-matched),root,soft starch in a peel,curved tropical fruit,banana plant,be peeled and slipped on,clown,slips on the peel,banana,
+Fruits,tropical,coconut,coco,kili kiwen,palmier,nearest headword (hand-matched),root,hard husk with water and flesh,large tropical nut,coconut palm,be cracked for its water,islander,cracks with a machete,coconut,
+Gourds and melons,melons,watermelon,pastèque,kili telo suli,courge,"word under it (low band, unchecked)",root,red watery flesh and black seeds,huge striped melon,trailing vine,be sliced at a picnic,kid at a picnic,spits seeds,watermelon slice,
+Gourds and melons,winter squash,pumpkin,citrouille,kili suli jelo,courge,"word under it (high band, unchecked)",root,orange flesh and seeds,large ribbed winter squash,pumpkin vine,be carved into a lantern,jack-o'-lantern carver,carves a face,pumpkin,
+Gourds and melons,winter squash,squash,courge,kili jelo kiwen,courge,is a headword,root,hard rind and dense flesh,elongated winter squash,squash vine,be roasted in halves,roast cook,halves and roasts,squash,
+Gourds and melons,cucumbers,cucumber,concombre,kili laso palisa,courge,"word under it (high band, unchecked)",root,cool watery flesh,long green gourd,cucumber vine,be sliced onto eyes,spa client,lays slices on eyes,cucumber,
+Roots and tubers,true tubers,potato,pomme de terre,kili ma,pomme,listed under pomme (pomme de terre),root,starchy flesh,underground stem tuber,potato plant,be dug and mashed,potato digger,digs up,potato,swollen underground stem
+Roots and tubers,tuberous roots,sweet potato,patate,kili ma suwi,racine,nearest headword (hand-matched),root,orange sweet flesh,tuberous root,sweet potato vine,be baked in embers,campfire baker,bakes in embers,sweet potato,
+Roots and tubers,taproots,carrot,carotte,kili ma jelo,racine,nearest headword (hand-matched),root,crunchy orange root,taproot,carrot plant,be pulled and munched,rabbit,pulls and munches,carrot,
+Roots and tubers,taproots,radish,,,,,excluded,,,,,,,,you said no
+Alliums,bulbs,garlic,ail,kili walo seli,ail,is a headword,root,pungent cloves,bulb of cloves,garlic plant,ward off and season,vampire hunter,strings a braid,garlic bulb,
+Alliums,bulbs,onion,oignon,kili sike pi telo oko,oignon,is a headword,root,layered rings,layered bulb,onion plant,make eyes water,weeping chef,chops and cries,onion,
+Brassicas,leafy,kale,chou,kasi laso moku,chou,is a headword,root,curly tough leaves,leafy brassica,kale plant,be massaged into salad,health nut,massages the leaves,kale,
+Brassicas,leafy,arugula,roquette,kasi lili seli,herbe,nearest headword (hand-matched),root,peppery small leaves,leafy salad brassica,arugula plant,bite back with pepper,salad tosser,tosses a salad,arugula,
+Brassicas,flowering,broccoli,brocoli,kasi laso sike,chou,nearest headword (hand-matched),root,green florets and stalk,flowering brassica like a tiny tree,broccoli plant,be steamed,child at dinner,hides under the plate,broccoli tree,
+Brassicas,seeds,mustard,moutarde,namako jelo,graine,nearest headword (hand-matched),root,yellow seeds and paste,brassica seed condiment,mustard plant,be squirted and spread,hot dog vendor,squirts a zigzag,mustard,seed and condiment as one root
+Leafy greens and herbs,greens,spinach,épinard,kasi laso telo,légume,nearest headword (hand-matched),root,dark tender leaves,leafy green,spinach plant,give strength,sailor,squeezes the can open,spinach,amaranth family; not a brassica
+Leafy greens and herbs,herbs,parsley,persil,kasi lili pi namako,herbe,nearest headword (hand-matched),root,flat green leaves,herb,parsley plant,garnish a plate,fussy waiter,garnishes a plate,parsley sprig,
+Leafy greens and herbs,flowers,lavender,lavande,kasi laso loje pi kon pona,fleur,nearest headword (hand-matched),root,purple flower spikes,fragrant flowering herb,lavender bush,calm and scent,Provence harvester,bundles and hangs,lavender,
+Leafy greens and herbs,flowers,hibiscus,ketmie,kasi loje suli,fleur,nearest headword (hand-matched),root,big red petals,large tropical flower,hibiscus shrub,tint tea red,hula dancer,tucks behind an ear,hibiscus,
+Leafy greens and herbs,flowers,chamomile,camomille,kasi jelo walo pi lape,fleur,nearest headword (hand-matched),root,small white daisies,flowering herb,chamomile plant,bring sleep,sleepy grandmother,steeps a cup,chamomile,
+Leafy greens and herbs,herbs,spearmint,menthe,kasi pi kon lete,herbe,nearest headword (hand-matched),root,cool green leaves,mint herb,spearmint plant,freshen breath,gum chewer,chews,mint leaf,
+Leafy greens and herbs,herbs,catnip,cataire,kasi pi soweli lili,chat,nearest headword (hand-matched),root,downy leaves,mint-family herb,catnip plant,send cats wild,house cat,rolls in it,catnip,
+Legumes,beans,beans (group),haricot,pan sike,fève,nearest headword (hand-matched),root,dried seeds in pods,legume seeds,bean plants,be soaked and stewed,cowboy at a campfire,stews in a pot,bean pot,group root; promote a single one only if it carries real meaning
+Legumes,soy,soybean,soja,pan sike walo,fève,nearest headword (hand-matched),root,pale round beans,legume seed,soy plant,be pressed into milk and tofu,tofu maker,presses curds,soybeans,
+Legumes,soy,miso,,,,,preparation,,,,,,,,fermenting soy: an action or scene
+Legumes,soy,textured soy protein,,,,,preparation,,,,,,,,extruded soy
+Legumes,groundnuts,peanut,arachide,kili kiwen ma,graine,nearest headword (hand-matched),root,two kernels in a papery shell,underground legume,peanut plant,be shelled at a ballgame,ballpark vendor,tosses a bag,peanut,
+Legumes,groundnuts,peanut butter powder,,,,,preparation,,,,,,,,folds into peanut
+Nuts,tree nuts,almond,amande,kili kiwen lili,amande,is a headword,root,oily kernel,tree-nut kernel,almond tree,be ground into paste,marzipan maker,grinds,almond,
+Nuts,tree nuts,walnut,noix,kili kiwen lawa,noix,is a headword,root,brain-shaped kernel,tree nut in hard shell,walnut tree,be cracked,nutcracker soldier,cracks,walnut,
+Seeds,oil seeds,sesame,sésame,pan lili walo,huile,word under it (confirmed),root,tiny oily seeds,pod-borne seeds,sesame plant,open the cave,Ali Baba,commands the door open,sesame pod,
+Seeds,oil seeds,black sesame,,,,,variant,,,,,,,,colour variant of sesame
+Seeds,oil seeds,sunflower seed,tournesol,pan pi kasi suno,graine,nearest headword (hand-matched),root,striped shell and kernel,seed of a sunflower head,sunflower,follow the sun,baseball player,spits shells,sunflower,
+Seeds,oil seeds,flax,lin,pan lili pi linja,lin,is a headword,root,brown oily seeds and fibre,seed and fibre plant,flax plant,give oil and linen,linen weaver,spins thread,flax stalk,
+Seeds,oil seeds,flax meal,,,,,variant,,,,,,,,milled flax
+Seeds,gel seeds,chia,chia,pan lili pi telo ko,graine,nearest headword (hand-matched),root,tiny seeds that gel,mint-family seed,chia plant,swell into gel,pet-sprouter,sprouts a clay pet,chia pet,
+Seeds,gel seeds,psyllium husk,psyllium,kasi pi telo ko,graine,nearest headword (hand-matched),root,fibrous husks,seed husk,plantago plant,swell and bind,anxious dieter,stirs a thick glass,psyllium jar,
+Seeds,hemp,hemp hearts,chanvre,pan pi kasi linja,chanvre,is a headword,root,soft shelled kernels,hulled hemp seed,hemp plant,give rope and protein,sailor coiling rope,coils rope,hemp rope,shelled hemp seed
+Grains,cereals,oats,avoine,pan pi soweli tawa,avoine,is a headword,root,flat grain flakes,cereal grain,oat plant,feed horses and porridge,stable hand,feeds a horse,oat sack,
+Grains,cereals,groats,,,,,variant,,,,,,,,hulled whole oats (or buckwheat groats)
+Fungi,mushrooms,white mushroom,champignon,soko walo,champignon,is a headword,root,pale cap and stem,cultivated button mushroom,spores in compost,sprout overnight,mushroom grower,picks in the dark,button mushroom,
+Fungi,mushrooms,brown mushroom,,,,,variant,,,,,,,,same species as white (cremini)
+Fungi,mushrooms,king oyster,pleurote,soko suli,champignon,nearest headword (hand-matched),root,thick white stem,oyster mushroom,spores on straw,be sliced like scallops,vegan chef,sears like scallops,king oyster,
+Fungi,mushrooms,lion's mane,hydne,soko pi linja walo,champignon,nearest headword (hand-matched),root,shaggy white spines,tooth fungus,spores on hardwood,look like a mane,lion tamer,brushes the mane,lion's mane,
+Fungi,yeasts,nutritional yeast,levure,ko jelo,ferment,nearest headword (hand-matched),root,golden flakes,deactivated yeast,yeast culture,taste like cheese,popcorn sprinkler,sprinkles on popcorn,yeast flakes,
+Spices,bark,cinnamon,cannelle,selo kasi suwi,écorce,word under it (confirmed),root,rolled inner bark,spice bark quill,cinnamon tree,scent and sweeten,bark peeler,rolls quills,cinnamon stick,
+Spices,seeds,nutmeg,muscade,kili kiwen namako,épice,nearest headword (hand-matched),root,hard brown seed,spice seed,nutmeg tree,be grated,eggnog grater,grates,nutmeg,
+Spices,other,spices (group),épice,namako,épice,is a headword,root,dried seeds barks and roots,seasonings,spice plants and traders,flavour and preserve,spice merchant,weighs on scales,spice rack,group root; promote a single one only if it carries real meaning
+Brews,coffee,coffee,café,telo pimeja,café,is a headword,root,roasted beans,brewed seed,coffee shrub,wake you up,barista,pulls a shot,coffee cup,
+Brews,tea,tea (generic),,,,,collapsed,,,,,,,,"teas become steeping, an action"
+Brews,tea,matcha,,,,,excluded,,,,,,,,you said no
+Brews,preparations,chai,,,,,preparation,,,,,,,,spiced milky pot: a scene
+Brews,preparations,yerba mate,,,,,preparation,,,,,,,,gourd and metal straw: a scene
+Other,supplements,protein powder,,,,,excluded,,,,,,,,processed; no plant identity
+Other,supplements,creatine,,,,,excluded,,,,,,,,not a plant
+Materials,metals,copper,cuivre,kiwen loje,cuivre,is a headword,root,reddish ductile metal,conductive metal,smelted ore,carry current,electrician,coils wire,copper wire,hook: electrician coiling wire
+Materials,metals,aluminium,aluminium,kiwen walo lili,métal,nearest headword (hand-matched),root,light silver metal,light metal,electrolysis of bauxite,be thin and light,recycler,crushes a can,aluminium can,hook: someone crushing a can
+Materials,metals,iron,fer,kiwen pimeja,fer,is a headword,root,heavy grey metal,ferrous metal,smelted ore in a forge,be shaped by heat,blacksmith,hammers at the anvil,horseshoe,hook: blacksmith hammering at the anvil
+Materials,glass and minerals,glass,verre,kiwen lukin,verre,is a headword,root,molten sand,clear brittle solid,sand melted in a furnace,let light through,glassblower,blows a bubble,glass bubble,hook: glassblower blowing a bubble
+Materials,glass and minerals,sand,sable,ko kiwen,sable,is a headword,root,tiny grains,loose mineral grains,eroded rock,flow and measure time,child,pours an hourglass,hourglass,hook: child pouring an hourglass
+Materials,glass and minerals,stone,pierre,kiwen,pierre,is a headword,root,solid rock,hard mineral mass,cooling and pressure,build and last,mason,stacks a wall,stone block,hook: mason stacking a wall
+Materials,synthetics,plastic,plastique,kiwen pi ilo pali,matière,nearest headword (hand-matched),root,polymer,mouldable synthetic,refined oil,take any shape,3D printer operator,extrudes a part,printed part,hook: 3D printer extruding a part
+Materials,wood,wood,bois,kasi kiwen,bois,is a headword,root,fibrous grain,cut tree tissue,growing tree,be cut and built with,carpenter,saws a plank,plank,hook: carpenter sawing a plank
