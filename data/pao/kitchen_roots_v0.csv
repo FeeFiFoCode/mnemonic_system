@@ -1,0 +1,65 @@
+category,subcategory,item,status,note
+Fruits,berries,blueberry,root,
+Fruits,berries,strawberry,root,
+Fruits,stone fruits,plum,root,
+Fruits,stone fruits,peach,root,
+Fruits,stone fruits,mango,root,botanically a drupe; pictured as tropical
+Fruits,citrus,orange,root,
+Fruits,citrus,lemon,root,you have lemon juice
+Fruits,citrus,lime,root,you have lime juice
+Fruits,tropical,banana,root,
+Fruits,tropical,coconut,root,
+Gourds and melons,melons,watermelon,root,
+Gourds and melons,winter squash,pumpkin,root,
+Gourds and melons,winter squash,squash,root,
+Gourds and melons,cucumbers,cucumber,root,
+Roots and tubers,true tubers,potato,root,swollen underground stem
+Roots and tubers,tuberous roots,sweet potato,root,
+Roots and tubers,taproots,carrot,root,
+Roots and tubers,taproots,radish,excluded,you said no
+Alliums,bulbs,garlic,root,
+Alliums,bulbs,onion,root,
+Brassicas,leafy,kale,root,
+Brassicas,leafy,arugula,root,
+Brassicas,flowering,broccoli,root,
+Brassicas,seeds,mustard,root,seed and condiment as one root
+Leafy greens and herbs,greens,spinach,root,amaranth family; not a brassica
+Leafy greens and herbs,herbs,parsley,root,
+Leafy greens and herbs,flowers,lavender,root,
+Leafy greens and herbs,flowers,hibiscus,root,
+Leafy greens and herbs,flowers,chamomile,root,
+Leafy greens and herbs,herbs,spearmint,root,
+Leafy greens and herbs,herbs,catnip,root,
+Legumes,beans,beans (12 types),placeholder,name them to split into roots
+Legumes,soy,soybean,root,
+Legumes,soy,miso,preparation,fermenting soy: an action or scene
+Legumes,soy,textured soy protein,preparation,extruded soy
+Legumes,groundnuts,peanut,root,
+Legumes,groundnuts,peanut butter powder,preparation,folds into peanut
+Nuts,tree nuts,almond,root,
+Nuts,tree nuts,walnut,root,
+Seeds,oil seeds,sesame,root,
+Seeds,oil seeds,black sesame,variant,colour variant of sesame
+Seeds,oil seeds,sunflower seed,root,
+Seeds,oil seeds,flax,root,
+Seeds,oil seeds,flax meal,variant,milled flax
+Seeds,gel seeds,chia,root,
+Seeds,gel seeds,psyllium husk,root,
+Seeds,hemp,hemp hearts,root,shelled hemp seed
+Grains,cereals,oats,root,
+Grains,cereals,groats,variant,hulled whole oats (or buckwheat groats)
+Fungi,mushrooms,white mushroom,root,
+Fungi,mushrooms,brown mushroom,variant,same species as white (cremini)
+Fungi,mushrooms,king oyster,root,
+Fungi,mushrooms,lion's mane,root,
+Fungi,yeasts,nutritional yeast,root,
+Spices,bark,cinnamon,root,
+Spices,seeds,nutmeg,root,
+Spices,other,30 or so jars,placeholder,name them to split into roots
+Brews,coffee,coffee,root,
+Brews,tea,tea (generic),collapsed,"teas become steeping, an action"
+Brews,tea,matcha,excluded,you said no
+Brews,preparations,chai,preparation,spiced milky pot: a scene
+Brews,preparations,yerba mate,preparation,gourd and metal straw: a scene
+Other,supplements,protein powder,excluded,processed; no plant identity
+Other,supplements,creatine,excluded,not a plant
