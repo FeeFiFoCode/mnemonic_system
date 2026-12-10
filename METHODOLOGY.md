@@ -1,0 +1,65 @@
+# Methodology log
+
+This file records how each dataset was produced and checked, so results can be reproduced and trusted (or distrusted) for the right reasons. Add a new dated entry for each step, and don't rewrite old ones. If a number changes, add a new entry that says so.
+
+Conventions:
+- **Accuracy** = share of rows whose word truly belongs under its headword, scored yes = 1, partly = 0.5, no = 0.
+- **Margin** = approximate 95% interval for a proportion, ±1.96·√(p(1−p)/n).
+- Judges are LLM sub-agents. Each one gets only the rows and the rubric (below), and never the band label or how the rows were made.
+
+---
+
+## 2026-12-09 · Step 1: Headword list
+
+- **Source:** OCR text of Boissière, *Dictionnaire analogique* (1862), Internet Archive `fre_b1216405` (`source/`).
+- **Problem:** the scan garbled most capitalised group headings.
+- **Method:** collect every target of the book's "V." (see-also) references and its "(*)" group markers. Keep the French words (checked against the pyspellchecker French list) that are referenced at least twice or carry a group marker. Remove obvious noise by hand.
+- **Result:** 1,573 headwords (the book has about 2,000). Each was hand-glossed in English and tagged with a type (Concrete / Abstract / Action / Quality) and one of 23 broad fields. The fields are ours, not Boissière's.
+- **Output:** `data/boissiere_headwords.csv`.
+- **Known gaps:** about 430 groups are missing. Some headwords are homographs (GRAVE serious vs graver engrave) or misreads (COI).
+
+## 2026-12-09 · Step 2: Word extraction
+
+- **Script:** `scripts/boissiere_extract.py`.
+- **Method:** find body entries of the form "Word, definition". Split them into runs wherever the alphabetical order resets (each group is alphabetical inside), or where there's a gap of more than 4,000 characters. Label each run with the headword that scores highest by IDF-weighted mentions in its definitions, plus a bonus for a capitalised heading just before the run.
+- **Bands:** high = score ≥ 15 or a matching heading; medium = 8 to 15; low = under 8.
+- **Result:** 32,646 word→headword links across 1,378 headwords (11,804 high, 9,111 medium, 11,731 low).
+- **Known bug:** accents are stripped when matching, so côte and côté (and similar pairs) can merge. Not fixed yet.
+
+## 2026-12-09 · Step 3: Spot check by band
+
+- **Method:** 50 random rows per band (seed 42), labelled A/B/C so the judges couldn't see the band. One judge per set.
+- **Rubric:** *yes* = clearly in the headword's idea group (not only synonyms; use, cause, part, kind and idiom all count); *partly* = plausible but weak, or too garbled to be sure; *no* = belongs to another group, or is OCR junk or an index fragment.
+
+| Band | Yes / partly / no | Accuracy | Margin |
+|---|---|---|---|
+| High | 39 / 3 / 8 | 81% | ±11 |
+| Medium | 20 / 11 / 19 | 51% | ±14 |
+| Low | 11 / 10 / 29 | 32% | ±13 |
+
+- **Size-weighted overall:** about 55% of all links, roughly 18,000 correct pairs.
+- **Output:** `data/checks/spotcheck_by_band.csv`.
+
+## 2026-12-09 · Step 4: Partial full check of the high band
+
+- **Method:** shuffle all 11,804 high-band rows (seed 7) and split them into five non-overlapping parts, one judge each, same rubric. **Stopped early because of token cost** (the estimate was several million tokens). Judges re-read their growing context for every batch of 200 rows, so cost grows faster than linearly.
+- **Result:** 3,798 rows judged, a random third of the band: 3,038 yes, 410 partly, 350 no, so **85.4% ±1.1**.
+- **Error patterns:** about half the *no* rows are junk (index fragments, "etc."). *Partly* rows are mostly homograph headwords or bare cross-references. Real misassignments are rare.
+- **Output:** `data/checks/high_band_judged.csv`.
+- **Lesson:** for estimating accuracy, a few hundred random rows give ±3–5% at a tiny fraction of the cost. Judge every row only when per-row verdicts are actually needed, and then use many small fresh workers, not a few long-running ones.
+
+## 2026-12-09 · Step 5: Junk filter
+
+- **Script:** `scripts/junk_filter.py` (rules only, no model calls). It adds a `Junk` column to `data/boissiere_words.csv`.
+- **Rules:** `empty_def` (definition under 4 letters, or only "etc."), `index_frag` (grammar tags such as ", sm." or a "V. word" see-also at the start), `bad_token` (the entry word isn't word-shaped).
+- **Flagged:** 2,357 of 32,646 rows (1,370 index fragments, 974 empty definitions, 13 bad tokens).
+- **Checked against the 3,798 judged high-band rows:** it catches 105 of 350 *no* rows (30%) and wrongly removes 12 of 3,038 *yes* rows (0.4%). High-band accuracy after filtering is **88.0%** (from 85.4%).
+- **Tried and rejected:** a threshold of under 8 letters caught more junk (131 *no*) but removed 45 *yes* rows with short valid definitions (sabot → toupie, terroir → cru).
+
+---
+
+## Open items
+1. Fix the accent-stripping bug in the extraction, then rerun steps 2 and 5.
+2. Split homograph headwords (GRAVE vs GRAVER, etc.) and drop misread ones (COI).
+3. Recover the missing headwords and subgroup numbers.
+4. Tag each kept word's relation to its headword (material, kind or part, maker, purpose, person, action, place, idiom), which maps onto Aristotle's four causes, then derive Person, Action and Object.

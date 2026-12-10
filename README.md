@@ -47,7 +47,9 @@ Headwords typed as *Action* fill the action slot directly. Headwords typed as *Q
 
 - `source/boissiere_1862_hocr_searchtext.txt.gz`: the OCR text of the book, from Internet Archive item `fre_b1216405`. The scan is messy.
 - `data/boissiere_headwords.csv`: 1,573 idea headwords with an English gloss, a type (Concrete / Abstract / Action / Quality) and one of 23 broad fields. The fields are hand-tagged, not Boissière's. The list was rebuilt mainly from the book's "V." (see also) index references, because the scanned headings are garbled. The book has about 2,000 groups, so some are missing. "Refs in index" counts how often a headword is referred to.
-- `data/boissiere_words.csv`: 32,646 related words linked to 1,378 headwords, each with the start of its raw OCR definition and a match confidence (high / medium / low). This is a first pass: some words are garbled, and the low-confidence rows may sit under the wrong headword.
+- `data/boissiere_words.csv`: 32,646 related words linked to 1,378 headwords, each with the start of its raw OCR definition, a match confidence (high / medium / low) and a `Junk` flag (empty = keep). Measured accuracy: high about 85% (88% after dropping junk), medium about 51%, low about 32%.
+- `data/checks/`: judge verdicts behind those numbers.
+- **`METHODOLOGY.md`**: a dated log of how every dataset was made and checked. Read it before using the numbers.
 
 ### How the entries are structured
 
