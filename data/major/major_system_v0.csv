@@ -4,15 +4,15 @@ number,sound,word,sound_heard,role,status,link_to_root,note
 0,S/Z,ice,S,object,chosen (draft),water (frozen),PAO for 0: Oz saws ice
 0,S/Z,sea,S,candidate,candidate,water,
 0,S/Z,sew,S,candidate (action),candidate,cloth (seamstress),
-0,S/Z,ace,S,candidate (object),candidate,,the ace card
+0,S/Z,ace,S,candidate (object),candidate,,the ace card; be wary: may clash with the ace in the card system
 0,S/Z,soy,S,candidate (object),candidate,soybean,
 0,S/Z,sow,S,candidate (object),candidate,,a female pig
 0,S/Z,sigh,S,candidate (action),candidate,,
 0,S/Z,sue,S,candidate (action),candidate,,
 0,S/Z,zoo,Z,candidate (place),candidate,,
 0,S/Z,ooze,Z,candidate (action),candidate,,
-0,S/Z,hose,Z,candidate (object),candidate,water (firefighter),h is silent in the major system
-0,S/Z,haze,Z,candidate (object),candidate,,h is silent
+0,S/Z,hose,Z,candidate (object),candidate,water (firefighter),"be wary: h is silent in the standard major system, but if the card conlang uses H as a consonant (e.g. for J, Q or K) this word stops being pure 0"
+0,S/Z,haze,Z,candidate (object),candidate,,"be wary: h is silent in the standard major system, but if the card conlang uses H as a consonant (e.g. for J, Q or K) this word stops being pure 0"
 0,S/Z,eyes,Z,candidate (object),candidate,,
 0,S/Z,ease,Z,candidate (action),candidate,,
 0,S/Z,Zoe,Z,candidate (person),candidate,,
